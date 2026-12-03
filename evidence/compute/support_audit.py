@@ -3,7 +3,7 @@ from fractions import Fraction as Q
 import sys
 from pathlib import Path
 import json
-sys.path.insert(0,str(Path(__file__).parent/"checks"))
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"source"/"checks"))
 import Cap77Narrow as p
 import Cap77NarrowIndependent as q
 import Cap77NarrowTilt as t

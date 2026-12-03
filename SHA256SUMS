@@ -4,7 +4,7 @@
 7208f3fc5b26ddb255fa186611a7bb4b6f3589f36855829ae0e913790872ac31  ./REPRODUCE.md
 8ff3d824e175470173b44abb4c283c2796ea685ea9a780866a4572ed76f10e0d  ./evidence/compute/COMPUTATIONAL_AUDIT.md
 99a1d9aa29cfb32d4e1c1b60f1d371963662de3aca564f7f422371c2e06154b6  ./evidence/compute/independent_ledger.py
-129d39014f743aaeca0a2040fff8b524a6ef19073d5bffe29c1e572e1d12411e  ./evidence/compute/negative_controls.py
+0123f69383cddf9a18963714024b68d56ff0fcf98b5223e017aa09d4fadd15eb  ./evidence/compute/negative_controls.py
 8828e462d56f00a8a233fc07ef69bf3e02221f9b43fdbd1cdac9477238875f83  ./evidence/compute/out/Cap76Even.json
 03a29341a49c1332b8ea4e7b7fe7596ecabc297906804f5be7a1d87fd2bf4171  ./evidence/compute/out/Cap76EvenIndependent.json
 ebf8e40a940ec8715641f7699b00e49bcce3d3c796d39e774c18182b5c9c7f2e  ./evidence/compute/out/Cap77Coverage.json
@@ -46,7 +46,7 @@ abdb2441a9668f6317471a147fbea3de7ed00f884958680eb7cf9fbee2000a59  ./evidence/com
 82baf07c9abe6e4b10ddbc614a17da2b54fe90567cafb10a2ea0f004fd27c8d8  ./evidence/compute/out/support_audit.json
 0a24662edfb94eab943c589b3a325ec120043a9cb53117853f966111b538449f  ./evidence/compute/out/upper83_count.json
 806ad5f8cce1ce4e9da081d8c3d95bb2f4d389eea5ebb3d60ca15166c349713d  ./evidence/compute/replay_manifest.py
-c33cba79d50735c5a3aa421f42a3e6cd5e81effd7fb0014981ccb851cdcb4e34  ./evidence/compute/support_audit.py
+4010e673b5f9759ec014d44310ab9dcae732f784f68d10278b52549a2a38f204  ./evidence/compute/support_audit.py
 8c31866f1c724d72434bfc88e12b50b5fdac1993321e62bd481e33609ae84cf2  ./evidence/lean/LEAN-SCOPE.md
 65da2fb913481dd3ccb010285d9304b1b2977580f90a750762c9df7b64009298  ./evidence/lean/cap77-retained-con-ron.log
 4b06b91c5a1f97aa9bc2209a074046f3dbaad86fb6d38475562771d3c586464d  ./evidence/lean/cap77-retained-leanchecker-paranoid.log

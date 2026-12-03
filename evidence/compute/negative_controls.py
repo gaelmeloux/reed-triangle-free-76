@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import tempfile
 import sys
-sys.path.insert(0,str(Path(__file__).parent/"checks"))
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"source"/"checks"))
 import Cap77Coverage as c
 import Cap77WidthPlanes as w
 
