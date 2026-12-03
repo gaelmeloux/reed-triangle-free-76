@@ -1,0 +1,25 @@
+{
+  "arithmetic": {
+    "93": {
+      "growth_below_cap_lower": "5.01578332",
+      "full_degree_growth_lower": "4.88103157",
+      "transform_below_cap_upper": "0.06607401"
+    },
+    "90": {
+      "growth_below_cap_lower": "5.05726890",
+      "full_degree_growth_lower": "4.92251715",
+      "transform_below_cap_upper": "0.06295776"
+    }
+  },
+  "coupon_list_multisets": {
+    "1": 35,
+    "2": 330,
+    "3": 3876,
+    "4": 3876
+  },
+  "marked_measure": {
+    "graphs": 51,
+    "identities": 1638,
+    "strict_after_dropping_indicator": 24
+  }
+}

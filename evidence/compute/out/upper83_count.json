@@ -1,0 +1,71 @@
+{
+  "profile_certificates": [
+    {
+      "palette": 43,
+      "cap": 83,
+      "b": "7/125",
+      "c": "1/500",
+      "leaf_counts": {
+        "coupon": 295,
+        "infeasible": 87,
+        "mark_at_most_one": 21
+      },
+      "maximum_depth": 22,
+      "growth_lower": 4.4059008688051575,
+      "full_growth_lower": 4.274215398227415,
+      "moment_upper_exact": "872141/4840000",
+      "moment_upper": 0.1801944214876033
+    },
+    {
+      "palette": 42,
+      "cap": 80,
+      "b": "59/1000",
+      "c": "2083/1000000",
+      "leaf_counts": {
+        "coupon": 199,
+        "infeasible": 44,
+        "mark_at_most_one": 17
+      },
+      "maximum_depth": 18,
+      "growth_lower": 4.447373339696988,
+      "full_growth_lower": 4.3156878691192455,
+      "moment_upper_exact": "1732727863/9680000000",
+      "moment_upper": 0.17900081229338843
+    }
+  ],
+  "control_growth_failures": [
+    {
+      "palette": 43,
+      "cap": 84,
+      "subfull_degree": 83,
+      "growth_upper": 4.274215398227415,
+      "required": 4.4
+    },
+    {
+      "palette": 42,
+      "cap": 81,
+      "subfull_degree": 80,
+      "growth_upper": 4.3156878691192455,
+      "required": 4.4
+    }
+  ],
+  "control_single_tangent": [
+    {
+      "time": "44081/20000",
+      "list_histogram": {
+        "1": 20,
+        "43": 62
+      },
+      "single_tangent_envelope_lower": 0.9948251662109027,
+      "pair_payment": 0.8736744186046511
+    },
+    {
+      "time": "3",
+      "list_histogram": {
+        "5": 82
+      },
+      "single_tangent_envelope_lower": 0.13831216937645302,
+      "pair_payment": 0.06476903408
+    }
+  ]
+}

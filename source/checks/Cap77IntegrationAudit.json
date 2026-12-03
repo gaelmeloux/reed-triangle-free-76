@@ -1,0 +1,39 @@
+{
+  "degree_ledger": {
+    "degree_75_cost": "21549314087/137842000000",
+    "degree_76_using_75_price": "109189949857/689210000000",
+    "degree_76_cost": "538789823198507/3446050000000000",
+    "degree_76_slack": "94301493/3446050000000000",
+    "largest_76_slope_at_fixed_other_coefficients": "1473809397/399493012000",
+    "degree_76_using_rounded_slope": "6734874038397/43075625000000",
+    "degree_75_growth": "12772266525/3019340368",
+    "degree_76_growth": "3094829141/754835092",
+    "degree_77_growth": "11986366603/3019340368"
+  },
+  "graph_fibres": {
+    "missing_cancelled_states": "815915283247897734345611269596115894272000000000",
+    "unmarked_numerator_after_cancelling_one_positive_width": "12089258196146290931146476752102265654388730403884105728000000000",
+    "two_leaf_weighted_product": "1601/1521",
+    "two_leaf_uniform_exterior_product": "31199/29640"
+  },
+  "balanced_60_16": {
+    "true_mark": 0.054225173452844694,
+    "original_binomial": 0.08951939304645987,
+    "one_row_binomial": 0.08920945267378058,
+    "new_payment": 0.09021822623159645
+  },
+  "growth_witness_first_marks": [
+    "363999979344577/2000000000000000",
+    "4464521937873443/28500000000000000"
+  ],
+  "old_positive_price_transfer": {
+    "singleton_count": 16,
+    "full_row_count": 60,
+    "new_minus_retained_price": -0.0056429290419445395
+  },
+  "word_checks": {
+    "four_colour_four_row_profiles": 3060,
+    "forced_label_overlap_mean": "16/27",
+    "invalid_second_compression_decreasing_hinge_gap": "1/27"
+  }
+}

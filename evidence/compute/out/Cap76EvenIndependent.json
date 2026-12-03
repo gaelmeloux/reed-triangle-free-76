@@ -1,0 +1,28 @@
+{
+  "palette": 40,
+  "degree_cap": 76,
+  "activity": "83/20",
+  "mark_budget": "187/1000",
+  "row_sizes_checked": 40,
+  "tangent_times_checked": 6,
+  "cover": {
+    "grid_denominator": 1536,
+    "split_aspect_ratio": "17/11",
+    "leaf_counts": {
+      "ordinary": 741,
+      "outside": 105,
+      "singletons": 157,
+      "unit": 23
+    },
+    "total_leaves": 1026,
+    "maximum_depth": 21
+  },
+  "induction": {
+    "moment_upper": "1066604543/5717870000",
+    "moment_decimal_upper": "0.186538788570",
+    "degree_75_growth_lower": "4.150799113171",
+    "degree_76_growth_lower": "4.017564999564",
+    "degree_76_growth_upper": "4.017564999683",
+    "same_scalar_growth_below_activity_at_degree_76": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "count_triples": 79079,
+  "trials": 39,
+  "intervals": 224761,
+  "intervals_by_depth": {
+    "0": 38817,
+    "1": 94791,
+    "2": 71401,
+    "3": 19752
+  },
+  "slack_scale": 1000000000000,
+  "minimum_box_slack": 76485,
+  "refused_40_trial_excess_lower_nano": 290277
+}

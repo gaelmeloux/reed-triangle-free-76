@@ -1,0 +1,42 @@
+{
+  "through_75": {
+    "base": "29/400",
+    "ordered_terms": [
+      "534717/32800000",
+      "429358989/6724000000",
+      "25338081/6892100000"
+    ],
+    "product": "0",
+    "total": "21549314087/137842000000",
+    "slack": "2282613/137842000000"
+  },
+  "at_76": {
+    "base": "303/4000",
+    "ordered_terms": [
+      "21918584547/2050000000000",
+      "220481643/3362000000",
+      "6594843/1723025000"
+    ],
+    "product": "1/2000",
+    "total": "538789823198507/3446050000000000",
+    "slack": "94301493/3446050000000000"
+  },
+  "growth_surplus_at_76_scaled": "26319/410000000",
+  "growth_surplus_at_77_scaled": "-1964644529/1640000000",
+  "positive_reward_at_77_scaled": "11986366603/328000000",
+  "finite_graph_weight_test": {
+    "palette": 3,
+    "exterior_words": 27,
+    "empty_fibres": 6,
+    "states": 72,
+    "multiplicities": [
+      0,
+      2,
+      4,
+      8
+    ],
+    "weighted_mark": "470971/750000",
+    "unweighted_positive_fibre_mark": "4118181/7000000",
+    "weighted_unnormalized_product_observable": "38/3"
+  }
+}

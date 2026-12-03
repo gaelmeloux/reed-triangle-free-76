@@ -1,0 +1,32 @@
+{
+  "colours": 41,
+  "cap": 79,
+  "activity": "41/10",
+  "mark_limit": "91/500",
+  "coefficients": [
+    "709/10000",
+    "551/500000",
+    "13/400000"
+  ],
+  "small_singleton_domains": 1620,
+  "closed_box_leaves": {
+    "prefix": 2922,
+    "unit": 280,
+    "four_rows": 270
+  },
+  "maximum_depth": 13,
+  "subfull_growth_lower": 4.100267073047034,
+  "full_growth_lower": 3.966976374310493,
+  "same_chart_subfull_at_cap80_upper": 3.966976374310493,
+  "same_chart_subfull_at_cap77_with_40_colours_upper": 4.01326452967872,
+  "mark_budget": "7828277759/43075625000",
+  "mark_budget_upper": 0.18173335288808926,
+  "strict_profile_control": {
+    "distinct_singletons": 17,
+    "full_rows_on_remaining_colours": 61,
+    "actual_mark": 0.3628323299224554,
+    "four_row_bound": 0.5715269519354006,
+    "payment": 0.5993069270833333,
+    "no_deferred_rows_bound": 0.6414067005801561
+  }
+}

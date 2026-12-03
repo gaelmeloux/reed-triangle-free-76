@@ -1,0 +1,27 @@
+[
+  {
+    "mutation": "drop one width leaf",
+    "result": "rejected",
+    "exception": "AssertionError"
+  },
+  {
+    "mutation": "append a repeated width leaf",
+    "result": "rejected",
+    "exception": "AssertionError"
+  },
+  {
+    "mutation": "drop binary signature count nine",
+    "result": "rejected",
+    "exception": "AssertionError"
+  },
+  {
+    "mutation": "drop first required middle singleton band",
+    "result": "rejected",
+    "exception": "AssertionError"
+  },
+  {
+    "mutation": "round up final first-mark coefficient",
+    "result": "rejected",
+    "exception": "AssertionError"
+  }
+]

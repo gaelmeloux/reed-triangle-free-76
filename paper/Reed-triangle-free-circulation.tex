@@ -1,0 +1,1060 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.04in]{geometry}
+\usepackage{amsmath,amsthm,array,booktabs,hyperref}
+\hypersetup{hidelinks,pdftitle={Reed's bound for triangle-free graphs of maximum degree at least 76}}
+\urlstyle{same}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<->cmex10}{}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{DOI: \nolinkurl{#1}}}
+\newcommand{\E}{\mathrm{E}}
+\newcommand{\Prb}{\mathrm{P}}
+\newcommand{\Bin}{\operatorname{Bin}}
+\newcommand{\Col}{\operatorname{Col}}
+\newcommand{\B}{\mathcal B}
+\newcommand{\fpart}[2]{(#1)_{#2}}
+\newcommand{\src}[1]{\path{#1}}
+\title{Reed's bound for triangle-free graphs\\of maximum degree at least 76}
+\author{Ga\"el Meloux}
+\date{2 December 2026 \quad\textnormal{\small Revision 2}\\[3pt]
+\textnormal{\small Manuscript for specialist circulation; not submitted}}
+\begin{document}
+\maketitle
+\begin{abstract}
+We obtain the ordinary-colouring bound
+$\chi(G)\le \lfloor\Delta(G)/2\rfloor+2$ for finite simple triangle-free
+graphs with $\Delta(G)\ge76$. The new endpoint is a computer-assisted
+proof that 40 colours suffice at maximum degree at most 77.
+The proof counts extensions of colourings across an independent
+neighbourhood. Its inductive estimates combine marked reciprocal
+moments with a product term. In fibres without singleton lists, retaining
+one draw reduces a convex comparison to 39 binomial trials at the original
+mean. In fibres with singleton lists, conditioning on a missed colour
+retains the incidences of the projected two-element lists.
+We state the finite inequalities separately from the graph induction and
+identify which parts have unconditional Lean proofs.
+\end{abstract}
+
+\section{Introduction}
+
+For a graph $G$, write $\chi(G)$, $\Delta(G)$ and $\omega(G)$ for
+its chromatic number, maximum degree and clique number. Vizing
+asked for bounds on the chromatic number of triangle-free graphs
+in terms of their maximum degree \cite{vizing}. Reed's conjecture
+\cite{reed} asserts
+\[
+  \chi(G)\le \left\lceil\frac{\Delta(G)+1+\omega(G)}{2}\right\rceil .
+\]
+For a triangle-free graph with an edge, $\omega(G)=2$, and the
+right-hand side is $\lfloor\Delta(G)/2\rfloor+2$. Molloy's
+asymptotic list-colouring theorem \cite[Theorem~1]{molloy} implies
+this bound for sufficiently large maximum degree. Kang and Rosenfeld
+give the explicit threshold 524 \cite[Theorems~4 and~6]{kang},
+including a list-colouring bound, and use the extension-counting
+approach of Hurley and Pirot \cite[Section~2]{hurley-pirot},
+which draws on Rosenfeld's counting method \cite{rosenfeld}.
+Theorem~\ref{th:main} lowers the explicit threshold for ordinary
+colourings with one common palette; it does not extend the
+list-colouring conclusion of \cite{kang} down to this threshold.
+
+\begin{theorem}\label{th:main}
+For every integer $q\ge40$, every finite simple triangle-free graph
+of maximum degree at most $2q-3$ has a proper $q$-colouring.
+\end{theorem}
+
+\begin{corollary}\label{cor:reed}
+If $G$ is a finite simple triangle-free graph and $\Delta(G)\ge76$,
+then $\chi(G)\le\lfloor\Delta(G)/2\rfloor+2$.
+\end{corollary}
+\begin{proof}
+Put $q=\lfloor\Delta(G)/2\rfloor+2$. Then $q\ge40$, and
+$\Delta(G)$ is $2q-4$ or $2q-3$ according as it is even or odd.
+Apply Theorem~\ref{th:main}.
+\end{proof}
+
+All graph orders are allowed, and 4-cycles are allowed. The
+principal calculation is for $q=40$: 40 colours suffice through
+degree cap 77, covering actual degrees 76 and 77. No
+list-colouring analogue of Theorem~\ref{th:main} is claimed here.
+
+\paragraph{Relation to the counting method.}
+As in \cite[Section~2]{hurley-pirot} and \cite[Section~2]{kang},
+we estimate the extension ratio from the uniform colouring law
+after deleting a vertex. The common starting point is that
+conditioning away from an independent neighbourhood gives
+independent choices from its available lists. The ingredients
+specific to the cap-77 argument below are the simultaneous
+induction on a marked miss statistic, the estimates obtained
+by cancelling several distinct list widths at a time, and the
+finite local inequalities that close this budget. The local
+comparison retains one actual draw in the zero-singleton case.
+In the positive-singleton case it conditions on a missed colour
+and accounts for the two-element lists that survive this erasure.
+We give both the graph transfer and the local reductions, with
+the exact numerical checks identified separately.
+
+\paragraph{Proof structure.}
+Proposition~\ref{prop:local} gives the local payment bounds
+used by the graph induction in Section~\ref{sec:graph}.
+Sections~\ref{sec:coupon}--\ref{sec:positive} give the reductions
+and finite checks that prove the proposition.
+Section~\ref{sec:suffix} covers the other palette sizes and
+completes Theorem~\ref{th:main}. Section~\ref{sec:scope} identifies
+the formal and computational evidence, including the precise
+boundary between executable calculations and the Lean proof.
+
+\section{The local inequalities}\label{sec:local}
+
+A \emph{row} is a nonempty subset $L_i$ of a common palette of 40 labels.
+Rows need not be distinct. For $d$ rows let $X$ count the labels missed
+by independent uniform choices from the rows. Put $s_i=|L_i|$,
+$x_i=1/s_i$, and $y_i=w(s_i)/s_i$, where
+\[
+  10^6\,\bigl(w(1),\ldots,w(7)\bigr)
+  =(1000000,133884,59219,31221,16503,7420,2358).
+\]
+Set $w(0)=0$ and $w(j)=0$ for $j\ge8$. Define
+\begin{align*}
+ U &= \sum_i y_i, &
+ P &= \sum_{i\ne j} y_i x_j, &
+ T &= \sum_{\substack{i,j,k\\\text{pairwise distinct}}} y_i x_jx_k, &
+ D &= \frac{\prod_i(1+2x_i)}{(61/41)^{76}} .
+\end{align*}
+The sums for $P$ and $T$ are ordered; only the first index carries a
+mark. All terminating decimals in the formulas denote exact rationals.
+
+\begin{proposition}[Finite list bounds]\label{prop:local}
+Write $\mathcal M=\E w(X)$. Then
+\begin{align}
+  \mathcal M &\le .0725+.0057U+.001237P+.000004T
+                &&(0\le d\le75),\label{eq:low}\\
+  \mathcal M &\le .07575+.00368919U+.001237P+.000004T+D/2000
+                &&(d=76).\label{eq:top}
+\end{align}
+If at least one row is a singleton in \eqref{eq:top}, the term $D/2000$
+can be omitted.
+\end{proposition}
+
+Proposition~\ref{prop:local} concerns fixed lists and independent draws. In a graph
+the lists are random and generally dependent. The next section explains
+why the local bounds can be used without assuming independence of the
+list sizes. Sections~\ref{sec:coupon}--\ref{sec:positive} give the proof
+reductions and name the finite checks in Proposition~\ref{prop:local}.
+
+\section{From list bounds to colourings}\label{sec:graph}
+
+Let $G$ be a finite simple triangle-free graph of maximum degree at
+most 77. For an induced vertex set $S$, write
+$Z(S)=|\Col(G[S])|$, with all colourings using the common
+40-label palette. For $v\in S$, let $H=S\setminus\{v\}$,
+let $W=N_{G[S]}(v)$, and put $d=|W|$. In a colouring $g$ of
+$H$, let $X_v(g)$ be the number of colours available at $v$.
+Counting the fibres of restriction from $S$ to $H$ gives
+\begin{equation}\label{eq:extension}
+ Z(S)=\sum_{g\in\Col(G[H])}X_v(g).
+\end{equation}
+
+\begin{lemma}[Filling-weighted exterior law]\label{lem:filling}
+For a proper colouring $h$ of $H\setminus W$, let $L_i(h)$
+be the available palette at $i\in W$ and $s_i(h)=|L_i(h)|$.
+There are exactly $M_h=\prod_{i\in W}s_i(h)$ extensions of $h$
+to $H$. If $Z(H)>0$, the probability of the exterior $h$ under
+the uniform law on $\Col(G[H])$ is $M_h/Z(H)$. Conditional on a
+positive fibre, the values at $W$ are independent uniform choices
+from the lists $L_i(h)$.
+\end{lemma}
+\begin{proof}
+The vertices in $W$ are pairwise nonadjacent, since an edge
+between two of them would form a triangle with $v$. Each list
+is therefore determined by $h$, and all combinations of one
+element per list are permitted. An empty list gives zero
+extensions. The empty neighbourhood gives the single empty
+choice. The probability assertion follows by dividing the
+extension count by $Z(H)$.
+\end{proof}
+
+We prove, simultaneously for all induced sets $S$ in increasing
+order of $|S|$, that $Z(S)>0$ and, for every $v\in S$ with
+$d\le76$,
+\begin{equation}\label{eq:invariants}
+ Z(S)\ge \ell Z(H),\qquad \E_{\Col(G[H])}w(X_v)\le f,\qquad
+ \ell=4.1,\quad f=.15635 .
+\end{equation}
+The empty set has exactly one colouring.
+We will use the two parts of \eqref{eq:invariants} only at
+strictly smaller induced sets when proving them for $S$.
+
+\begin{lemma}[Neighbour-deletion moments]\label{lem:deletion}
+Assume the induction hypotheses for sets strictly smaller than $S$.
+Under the uniform law on $\Col(G[H])$, the widths are positive.
+For any $A\subseteq W$ one has the first estimate below,
+and for any $j\in A$ one has the second:
+\begin{align}
+ \E_{\Col(G[H])}\prod_{i\in A}s_i^{-1}
+    &\le \ell^{-|A|}, \label{eq:unmarked}\\
+ \E_{\Col(G[H])}\left[w(s_j)\prod_{i\in A}s_i^{-1}\right]
+    &\le f\ell^{-|A|}. \label{eq:marked}
+\end{align}
+\end{lemma}
+\begin{proof}
+Write $K=H\setminus A$ and fix a proper colouring of $K$.
+Because $A$ is independent, restoring $A$ gives precisely the
+product of the available widths as the number of extensions.
+These widths agree with the corresponding widths in Lemma~\ref{lem:filling}:
+members of $W$ never constrain one another.
+Multiplying the reciprocal product by the extension count
+therefore gives 1 on every positive fibre and no contribution
+from a zero fibre. The unmarked sum before division by $Z(H)$
+is at most $Z(K)$.
+
+With the mark at $j$, the same cancellation leaves $w(s_j)$
+on every positive fibre. Nonnegativity lets us bound the sum
+above by the sum of the mark over \emph{all} proper colourings
+of $K$. This is the mark in the second assertion of
+\eqref{eq:invariants} at $j$ in $K\cup\{j\}$. This set is
+contained in $H$, so it is smaller than $S$; moreover $j$ has
+lost its neighbour $v$, and hence its degree there is at most 76.
+The marked sum is thus at most $fZ(K)$.
+
+Finally, reinsert the vertices of $A$ into $K$ in any order.
+Each is reinserted into a set contained in $H$ and has lost $v$.
+Every reinsertion can therefore use the first assertion of
+\eqref{eq:invariants} at a smaller set, with factor at least
+$\ell$. Hence $Z(K)/Z(H)\le\ell^{-|A|}$, proving both estimates.
+\end{proof}
+
+\subsection{The marked budget}
+
+For $d\le76$, Lemma~\ref{lem:filling} lets us average a local
+inequality with weights $M_h/Z(H)$. Apply \eqref{eq:marked} to ordered
+deletions of one, two, or three distinct neighbours:
+\begin{equation}\label{eq:ordered-bounds}
+ \E U\le df/\ell,\qquad
+ \E P\le\fpart d2 f/\ell^2,\qquad
+ \E T\le\fpart d3 f/\ell^3 .
+\end{equation}
+Here $\fpart dk=d(d-1)\cdots(d-k+1)$ counts ordered $k$-tuples of
+distinct indices. No product of expectations is substituted
+for one of these moments. At $d=76$, the extra charge in
+\eqref{eq:top} has mean at most $1/2000$: by \eqref{eq:unmarked},
+\[
+ \E\prod_{i\in W}(1+2/s_i)
+ =\sum_{A\subseteq W}2^{|A|}\E\prod_{i\in A}s_i^{-1}
+ \le(1+2/\ell)^{76}=(61/41)^{76}.
+\]
+Thus $\E D\le1$. In particular the \emph{same} upper price
+\eqref{eq:top}, including its nonnegative product term, can be used
+on every positive fibre at degree 76. The stronger positive-singleton
+bound does not introduce a separate graph-level budget.
+
+After substitution, the two upper bounds on the graph mean are
+\[
+\begin{array}{c|c|c}
+\text{Local degree} & \text{Upper bound} & \text{Slack below } f\\\hline
+d\le75 & 21549314087/137842000000 & 2282613/137842000000\\
+d=76 & 538789823198507/3446050000000000
+     & 94301493/3446050000000000
+\end{array}
+\]
+For $d\le75$ the positive falling-factorial terms in the price
+are nondecreasing in $d$, so the bound at 75 suffices.
+Both slacks are strict. This proves the marked half of
+\eqref{eq:invariants}.
+
+\subsection{Growth from a lower tangent}
+
+\begin{lemma}[Growth tangent]\label{lem:growth}
+In a positive fibre, let $A$ be the conditional mean of $X_v$
+and let $R=\sum_i 1/s_i$. For every $t>0$,
+\[
+  e^t A\ge (1+t)40-d-\sum_i h_t(s_i)/s_i,
+\]
+where $h_t(1)=t$ and
+$h_t(s)=s^2\log(s/(s-1))-s$ if $s\ge2$.
+\end{lemma}
+\begin{proof}
+For each label $c$, let $C_c$ be the sum of charges from the
+rows containing it. A nonsingleton row of width $s$ charges
+$-\log(1-1/s)$; a singleton row charges $1+t$ to its forced label.
+If $c$ is not forced, its miss probability is $e^{-C_c}$ by
+independence, and $e^{t-C_c}\ge1+t-C_c$. If $c$ is forced,
+its miss probability is zero and $1+t-C_c\le0$.
+Summing gives $e^t A\ge(1+t)40-\sum_c C_c$.
+Each nonsingleton row contributes $s\log(s/(s-1))
+=1+h_t(s)/s$ to $\sum_c C_c$; the contribution of a singleton
+is also $1+h_t(1)$. This proves the bound.
+\end{proof}
+
+At $t=2.21978$, the following finite comparisons hold:
+\[
+ e^t<9.205306,\qquad
+ h_t(s)\le .000251s+.54978+1.66975w(s)\quad(1\le s\le40).
+\]
+For $s\ge2$ the series
+$h_t(s)=\sum_{k\ge0}s^{-k}/(k+2)$ gives an upper enclosure by
+truncation and a geometric tail; the case $s=1$ is rational.
+The exponential upper bound is also a rational Taylor enclosure.
+The coefficients and enclosures are checked in the source files
+listed in Section~\ref{sec:scope}.
+
+By \eqref{eq:extension} and Lemma~\ref{lem:filling},
+$\E A=Z(S)/Z(H)$. Averaging Lemma~\ref{lem:growth}, and applying
+single deletions to $R$ and $U$, gives
+\[
+ 9.205306\,\frac{Z(S)}{Z(H)}
+ \ge (1+t)40-1.000251d-\frac d\ell(.54978+1.66975f).
+\]
+The right-hand side decreases with $d$. At $d=76$ it exceeds
+$9.205306\ell$ by $26319/410000000$. At $d=77$ it is still
+positive, namely $11986366603/328000000$. Only positivity is
+needed at full degree; every recursive use of growth pertains
+to a neighbour that has lost the root. This proves the growth
+half of \eqref{eq:invariants} and closes the induction. In
+particular, Proposition~\ref{prop:local} implies the $q=40$
+case of Theorem~\ref{th:main}.
+
+\section{Coupon comparisons}\label{sec:coupon}
+
+For a function $F$ on the integers write
+$\B_F(n,p)=\E F(\Bin(n,p))$. Define $\phi(0)=1.866116$ and
+$\phi(j)=w(j)$ for $j>0$. Its successive differences are nonpositive
+and nondecreasing. So are those of
+$\rho(j)=w(j+1)/(j+1)$, $j\ge0$. Both claims follow by checking the
+finite nonzero portion of the sequences.
+
+\begin{lemma}[Split-row comparison]\label{lem:coupon}
+Track $n$ labels in a row system and let $Y$ count those missed, with
+mean $A$. For any discretely convex $F$ on $\{0,\ldots,n\}$,
+$\E F(Y)\le\B_F(n,A/n)$ if $n>0$. A decreasing $F$ permits
+replacing $A/n$ by any smaller parameter in $[0,1]$.
+\end{lemma}
+\begin{proof}
+Replace each row in turn by independent hit coins, one per tracked
+label, preserving its single-label hit probabilities. Condition on
+the results of all other rows. If $b$ labels remain, the original
+row hits zero or one and the replacement hits an integer $K$ with
+the same mean. For $b>0$, the affine line through $F(b-1),F(b)$
+is below $F(b-K)$ at every possible integer $K$, with equality for
+the original outcomes. The case $b=0$ is constant. After all
+replacements the misses are independent Bernoulli variables of the
+same marginal probabilities as before.
+
+The comparison to a binomial sum is the convex-order inequality
+of Hoeffding \cite[Theorem~3]{hoeffding}. For completeness, if two
+Bernoulli parameters are $u,v$ and the remaining sum equals $k$, the
+conditional expectation is
+\[
+  F(k)+(u+v)\bigl(F(k+1)-F(k)\bigr)+uv\,
+  \bigl(F(k+2)-2F(k+1)+F(k)\bigr).
+\]
+Replacing $u,v$ by their average preserves the linear term
+and maximizes the product term, whose coefficient is nonnegative.
+Among maximizers at a fixed total mean choose one minimizing the sum
+of squares of the parameters. Balancing an unequal pair would retain
+maximality and decrease that sum, a contradiction. Hence equal
+parameters attain the maximum. Coupling Bernoulli trials using shared
+uniform variables gives stochastic monotonicity in the binomial
+parameter and the last assertion.
+\end{proof}
+
+\begin{lemma}[Retaining a draw]\label{lem:retained}
+In a nonempty family of rows on a palette of $q>1$ labels, let
+$X$ be the total number of missed labels and let $A=\E X$.
+For any discretely convex $F$ on $\{0,\ldots,q\}$,
+\[
+  \E F(X)\le \B_F(q-1,A/(q-1)).
+\]
+No condition on intersections with the retained row is needed.
+\end{lemma}
+\begin{proof}
+Condition on the retained row and replace every other row by split
+coins as in Lemma~\ref{lem:coupon}. For the retained row of size $s$,
+write $u_1,\ldots,u_s$ for the Bernoulli miss parameters after the
+replacement and before the retained draw. In this row's support,
+one uniformly chosen coordinate is suppressed. In the probability
+generating variable $1+y$ the resulting factor is
+\[
+  \frac1s\sum_{j=1}^s\prod_{i\ne j}(1+u_i y).
+\]
+Let $Q(z)=\prod_i(z-u_i)$. The roots $r_1,\ldots,r_{s-1}$ of
+$Q'(z)/s$ lie in $[0,1]$ by Rolle's theorem, with repeated roots
+counted with multiplicity. The displayed factor equals
+$\prod_{i=1}^{s-1}(1+r_i y)$, by substituting $z=-1/y$ in the
+derivative identity and cancelling powers; the equality at $y=0$
+is immediate. The other $q-s$ coordinates were not coupled to the
+retained draw. Each coordinate in the selected row had miss
+probability $u_i$ before that row was exposed, and it survives that
+draw with probability $1-1/s$. Hence its reference marginal
+$(1-1/s)u_i$ agrees with the actual miss marginal. So the reference
+law has $q-1$ independent Bernoulli parameters of total mean $A$.
+In particular $A\le q-1$, also because every actual outcome hits
+at least one label. Balance the parameters as in
+Lemma~\ref{lem:coupon}.
+\end{proof}
+
+\section{The degree-76 bound without singletons}\label{sec:zero}
+
+For $d=76$ and all $s_i\ge2$, multiplication of the original marginal
+miss probabilities, followed by AM--GM, gives
+\[
+ A\ \ge\ 40\left(\prod_i(1-1/s_i)^{s_i}\right)^{1/40}.
+\]
+Lemma~\ref{lem:retained} and the decrease of $\phi$ give a bound
+depending only on the width histogram. In particular, if
+$p=(\prod_i(1-1/s_i)^{s_i})^{1/40}$, then the payoff to enclose is
+$\B_\phi(39,40p/39)$. The latter parameter is at most one:
+the true mean $A$ is at most 39 because at least one draw is made.
+
+We detail one of the finite reductions. Fix the numbers of widths
+two, three and four; there are $\binom{79}{3}=79079$ triples with
+sum at most 76. The other $n$ rows have widths 5 through 40. For all widths $s\ge2$ put $a_s=(1-1/s)^s$ and $b_s=1+2/s$.
+For each wide width $s$ put
+\[
+  \lambda_s=\frac{1/s-1/40}{1/5-1/40},\quad
+\qquad K=\sum_{s_i\ge5}\lambda_{s_i}.
+\]
+Thus $K\in[0,n]$ and the wide-row reciprocal sum is
+$r'=n/40+7K/40$.
+
+\begin{lemma}[Width chords]\label{lem:chord}
+If $\nu_2,\nu_3,\nu_4$ are the narrow counts, then
+\[
+\begin{aligned}
+ p^{40}&\ge
+    \left(\prod_{s=2}^4 a_s^{\nu_s}\right)
+     a_{40}^{\,n-K}a_5^{\,K},\\
+ D&\ge\frac{\left(\prod_{s=2}^4 b_s^{\nu_s}\right)
+                   b_{40}^{\,n-K}b_5^{\,K}}{(61/41)^{76}} .
+\end{aligned}
+\]
+The right sides decrease and increase with $K$, respectively.
+\end{lemma}
+\begin{proof}
+Put $x=1/s$. The function
+$-\log(1-x)/x=\sum_{j\ge0}x^j/(j+1)$ is convex on
+$[1/40,1/5]$, while $\log(1+2x)$ is concave. The endpoint
+chords therefore give $a_s\ge a_{40}^{1-\lambda_s}a_5^{\lambda_s}$
+and $b_s\ge b_{40}^{1-\lambda_s}b_5^{\lambda_s}$. Multiply these
+rowwise inequalities and keep the narrow terms exact.
+As $a_5<a_{40}$ and $b_5>b_{40}$ the stated monotonicities
+follow. The primary verifier also checks both rowwise inequalities
+by integer powers at every width $5,\ldots,40$.
+\end{proof}
+
+A lower affine support on the mark supplies a width bound for
+the wide-row part of $U$: a line $a/s+b$ below $w(s)/s$ for
+all $s=5,\ldots,40$ gives $ar'+nb$, which can be replaced
+by its positive part. If several such lines are certified,
+one may take the maximum of their resulting lower bounds.
+
+With $R=\sum_i x_i$ and $J=\sum_i x_i^2$, the coefficients of $y_i$
+in $P$ and $T$ are, respectively,
+$R-x_i$ and $R^2-2Rx_i+2x_i^2-J$. For the wide rows the chord on
+$x^2$ gives $J_{\rm wide}\le (9/40)r'-n/200$. Substituting
+that upper bound for $J_{\rm wide}$ and $x_i=1/5$ for a wide
+marked row bounds both factors from below. The narrow rows use
+their actual reciprocals. The factor bounds increase with $K$,
+and can also be truncated below at zero. Thus on a closed interval
+the checker can charge the price at its lower end and the
+binomial comparison at the upper end after rounding the parameter
+down. Rational powers and directed integer roots verify the
+log-chord and probability directions. One implementation checks
+180719 intervals. A separate implementation uses logarithm-series
+enclosures, a weaker square-sum bound $J_{\rm wide}\le r'/5$, and
+224761 intervals. Independently of these two subdivisions, the
+real-domain Lean chart checks 668 leaves for the same inequality
+\eqref{eq:top}. These are covers of all allowed width histograms;
+none assumes any restriction on how the lists overlap.
+
+\section{Positive singleton counts and the lower degrees}
+\label{sec:positive}
+
+Write $m$ for the number of singleton rows, $b$ for the number of
+distinct forced labels, and $n=40-b$ for the number of eligible
+labels (outside the union of those rows).
+The distinction between $m$ and $b$ is essential: a repeated singleton
+increases the marked reciprocal cost but need not remove a new label.
+If $n=0$, the mark vanishes. In the other cases, let $p_c$ be the
+probability of missing eligible label $c$, and put $A=\sum_c p_c$.
+
+\subsection{Direct and coarse conditional estimates}
+\label{sub:coarse}
+
+The direct estimate on the full eligible palette is
+$\B_\phi(n,A/n)$ by Lemma~\ref{lem:coupon}. For a lower price $z$ on
+a width cell, choose a rational cutoff $a$ for which
+$\B_\phi(n,a/n)\le z$. The inequality then holds for $A\ge a$.
+If a lower bound for $A$ already exceeds the cutoff, no further
+comparison is required. Otherwise the rest of the check concerns
+$A\le a$.
+
+\begin{lemma}[Conditioning on a missed colour]\label{lem:erasure}
+For each eligible label $c$, conditional on missing $c$ the row
+choices are independent and uniform on $L_i\setminus\{c\}$.
+With $Y_c$ the number of other missed eligible labels in this
+experiment, one has
+\begin{equation}\label{eq:share}
+ \mathcal M=\sum_{c\ \mathrm{eligible}}p_c\,
+                         \E[\rho(Y_c)\mid c\,\mathrm{missed}].
+\end{equation}
+\end{lemma}
+\begin{proof}
+The conditioning event is the intersection of one restriction per
+independent row. Every restricted list is nonempty because $c$
+is eligible. Each eligible label is therefore missed with positive
+probability. In an outcome with $X>0$, summing $w(X)/X$ over the
+missed colours gives $w(X)$. If $X=0$, both the sum and $w(X)$
+vanish. Taking expectations gives \eqref{eq:share}.
+\end{proof}
+
+Let $h$ be the number of binary (width-two) rows. For an eligible
+$c$, let $\widetilde t_c$ count its binary rows and
+$t_c=\min(\widetilde t_c,n-1)$. Then
+$p_c\le2^{-\widetilde t_c}\le2^{-t_c}$ and
+$\sum_c t_c\le2h$. Each binary row containing $c$ forces its other
+label after erasure, so at most $\widetilde t_c$ other eligible
+colours are forced by those rows. If $t_c<n-1$, there are at least
+$J=n-1-t_c$ further eligible labels to track, outside $c$ and all
+those peers. Since $\rho$ decreases, discarding untracked misses
+can only increase the conditional comparison.
+For $J>0$ the binary contribution to the aggregate negative log
+of the tracked miss probabilities is at most
+$(h-t_c)\min(2,J)\log2$. A larger row of width $s$ contributes at
+most $\min(J,s-1)\log((s-1)/(s-2))$ after erasure.
+An upper bound $C_t$ on the aggregate loss, used at $t=t_c$,
+therefore gives the conditional score upper bound
+\[
+ B_t=\B_\rho(J,e^{-C_t/J}),\quad J=n-1-t>0,
+ \qquad B_{n-1}=1,
+\]
+by AM--GM and Lemma~\ref{lem:coupon}. A lower bound on
+$e^{-C_t/J}$ can replace this parameter, by decrease of the payoff.
+
+\begin{lemma}[Incidence and tilted payments]\label{lem:incidence}
+Assume $A\le a$ and use the conditional scores $B_t$ just defined.
+If $\alpha\ge B_0$ and $\delta\ge0$ satisfy
+$B_t\le\alpha+t2^t\delta$ over the feasible $t$, then
+\[
+ \mathcal M\le a\alpha+2h\delta.
+\]
+If $g_0$ is a lower bound on the miss mass of a set of eligible
+labels outside all binary rows, the right side may be decreased by
+$(\alpha-B_0)g_0$.
+
+Alternatively, suppose $0<\theta<1$, $u,\delta\ge0$ and
+$B_t\le B_0+u(1-\theta^t)+t2^t\delta$.
+If $\prod_c p_c\ge(g/n)^n$ for $g\ge0$, then
+\[
+ \mathcal M\le a B_0+u(a-g\theta^{2h/n})+2h\delta .
+\]
+\end{lemma}
+\begin{proof}
+Multiply each proposed score bound by $p_c$ and sum in
+\eqref{eq:share}. In either case
+$p_c\,t_c2^{t_c}\delta\le t_c\delta$, whose sum is at most
+$2h\delta$. In the first case, an untouched label contributes
+at most $B_0p_c$, recovering $(\alpha-B_0)g_0$.
+There are at least $(n-2h)_+$ untouched labels; summing the
+larger-row log charges on that many labels and using AM--GM
+gives a computable lower bound for their miss mass.
+For the second case, the sum subtracts
+$u\sum_c p_c\theta^{t_c}$. Writing $I=\sum_c t_c$, AM--GM gives
+\[
+ \sum_c p_c\theta^{t_c}\ge
+ n(\textstyle\prod_c p_c)^{1/n}\theta^{I/n}
+ \ge g\theta^{2h/n}.
+\]
+To turn this into an exact test one may substitute any rational
+$r\ge0$ with $r^n\le\theta^{2h}$ for $\theta^{2h/n}$.
+\end{proof}
+
+These comparisons use the number of incident rows but do not
+depend on the binary arrangement. They handle the marked
+lower-price cells and many middle cases at degree 76. Further derivations and executable-source pointers appear in the research notes
+\src{Cap77Narrow.md} and \src{Cap77NarrowTilt.md}. The remaining
+cells use the more detailed comparisons below.
+
+\subsection{Projected binary incidences}\label{sub:projection}
+
+Project each width-two row onto the eligible palette. The
+projection may be empty, a singleton or an edge, and equal
+projections retain multiplicity. For an eligible vertex $c$, let
+$\widetilde t_c$ be the \emph{uncapped} number of projected rows
+containing it, and $K_c$ its
+set of distinct eligible peers in those rows. Put
+\[
+ S_2=\sum_c \widetilde t_c,\qquad J_c=n-1-|K_c|,
+ \qquad I_c=\sum_{\substack{d\ \mathrm{eligible}\\ d\notin K_c\cup\{c\}}}
+                         \widetilde t_d.
+\]
+Erasing $c$ forces every peer in $K_c$, so the $J_c$ tracked labels
+are all the other eligible labels that can still contribute.
+Each binary incidence on them costs $\log 2$ in the negative log
+of their marginal product. Rows containing $c$ have no incidence
+on the tracked labels; each other row contributes once for each
+tracked endpoint it contains. The total binary log charge is
+exactly $I_c\log2$. For example, take projected rows $\{c\}$
+and $\{j,k\}$ with three distinct eligible labels. Then $S_2=3$
+and $I_c=2$, even though $S_2-2\widetilde t_c=1$. The first row
+contains a forced colour as its second endpoint in the original
+system.
+A row of original width $s\ge3$ contributes at most
+$\min(J_c,s-1)\log((s-1)/(s-2))$ after erasure, since its remaining
+width is at least $s-1$ and the bound decreases as that width rises.
+AM--GM on the tracked probabilities and Lemma~\ref{lem:coupon}
+give an upper conditional share $B_c$, using payoff $\rho$ and a
+downward-rounded binomial parameter. Use $B_c=1$ if $J_c=0$.
+Consequently \eqref{eq:share} is bounded by $\sum_c p_c B_c$.
+
+\subsection{Prefix bounds and the grouped dual}
+
+For any group of $v>0$ eligible colours with a total of $I$
+binary incidences, let $G(v,I)$ be an outward lower bound on $v$
+times the geometric mean of their marginal miss probabilities.
+The bound used before erasure is
+\[
+  v\exp\left(
+  -\frac{I\log2+\sum_{s_i\ge3}\min(v,s_i)\log(s_i/(s_i-1))}{v}
+  \right).
+\]
+Also $p_c\le2^{-\widetilde t_c}$. Set $g=G(n,S_2)$.
+Sort the colours by decreasing $B_c$. For a prefix of $k<n$
+colours with mass $M$, the individual caps give one upper bound,
+and the lower bound on the complementary mass gives another:
+$M\le a-G(n-k,I_{\rm rest})$. The product floor gives a third:
+\[
+  (g/n)^n \le (M/k)^k\big((a-M)/(n-k)\big)^{n-k}.
+\]
+The product bound follows by AM--GM on the prefix and its
+complement separately, using the cutoff $a$ for the total mass.
+The right side is decreasing on $[ak/n,a]$; differentiating its
+logarithm in the interior gives $k/M-(n-k)/(a-M)\le0$.
+Values below $ak/n$ are already bounded by that endpoint.
+Thus monotone rational bisection gives a safe upper bound on the
+prefix mass. To convert prefix bounds $M_k^+$ to a score bound,
+order $B_1\ge\cdots\ge B_n$ and use
+\[
+  \sum_{c=1}^n B_c p_c
+     \le B_n a+\sum_{k=1}^{n-1}(B_k-B_{k+1})M_k^+.
+\]
+This use of AM--GM bounds group totals, not individual marginals.
+
+On cells where the prefix bound is insufficient, group equal
+scores and relevant incidence statistics. For group $i$ let $v_i$
+be its cardinality, $B_i$ its common upper score and $z_i$ its
+mean marginal, with lower and upper bounds $l_i,u_i$. Then
+$\sum_i v_i z_i\le a$ and $\prod_i z_i^{v_i}\ge(g/n)^n$
+by AM--GM within each group. The first term below bounds the
+mass multiplier, the maximum bounds the remaining signed linear
+term, and the final term bounds the subtracted weighted mass.
+For $\lambda\ge0$ and $e_i>0$, adding and subtracting the linear
+terms and using AM--GM yields
+\[
+ \sum_i v_iB_i z_i\le
+ \lambda a+\sum_i v_i
+    \max_{z\in[l_i,u_i]}(B_i-\lambda+e_i)z
+       - g\left(\prod_i e_i^{v_i}\right)^{1/n}.
+\]
+Thus numerical search for multipliers need not be trusted:
+acceptance reduces to rational comparisons and, when needed,
+one comparison of positive integer powers after clearing
+denominators. More explicitly, let $L$ be the sum of the first two
+terms on the right before the final subtraction. If $L\le z$ the
+cell pays directly. If $L>z$ and $g>0$, accept the proposed
+multipliers only when $(L-z)^n\le g^n\prod_i e_i^{v_i}$.
+A cell with $L>z$ and $g=0$ cannot be certified by that test.
+
+\subsection{Exhaustion and precision}
+
+Fix a singleton count, distinct-forced count and binary count $h$.
+The other rows have widths 3 through 40. Bounding their aggregate
+reciprocal and marked-reciprocal sums by affine supports of these
+width points reduces the calculation to closed rectangles.
+The direct comparison in the lower-price and inherited-price
+checks, and in the $m=1,2$ check at degree 76, can track any
+$40-m$ labels outside the forced set. There are enough eligible
+labels because $b\le m$. If $Y$ counts misses among the tracked
+labels, then $Y\le X$ and $w(X)\le\phi(X)\le\phi(Y)$, since
+$\phi$ is a decreasing majorant of $w$. Every
+support is checked at each allowed width. For an upper bound on the
+number of rows the support includes a zero point corresponding to
+an unused row. The same supports and their analogues for logarithmic
+charges control the original and erased means. The payments $P,T$
+use the exact ordered factors in Section~\ref{sec:zero}, or the
+weaker coordinate bounds in the next subsection.
+An infeasibility test, the unit bound, or a certified direct,
+coarse conditional or projected estimate may close a rectangle.
+All approximations are rounded in the direction required by
+their inequality.
+
+For \eqref{eq:low}, the direct calculation covers singleton counts
+$0,1,2,11,12,13,14$, and a conditional marked calculation covers
+$15$ through $22$. The other cases use the inherited payment
+$.0845+.001237P+.000004T$ where needed: for $m\ge3$ the new
+constant and first mark already pay $.0845$. In large singleton
+counts the price alone exceeds one. Both lower-degree checkers
+treat the number of nonsingletons as an upper bound, so they cover
+smaller degrees as well. The inherited price used in these
+cases is checked under its own domain limits by
+\src{checks/Cap77SplitMark.py}, \src{checks/Cap77Narrow.py} and the
+separate \src{checks/Cap77NarrowIndependent.py}.
+The integration program reconciles those limits with the new cover.
+
+For positive fibres at $d=76$, the direct calculation handles $m=1,2$.
+For $3\le m\le9$ or $m\ge23$, the inherited price suffices because
+$U\ge m$ and $.07575+3(.00368919)>.0845$. In the middle range
+$10\le m\le22$, there are exactly
+$\sum_{m=10}^{22}m(77-m)=12506$ triples
+$(m,b,h)$ with $1\le b\le m$ and $0\le h\le76-m$.
+In these covers, detailed projected-incidence comparisons occur only
+at the pairs $(m,n)=(16,24),(17,23),(18,22)$.
+The primary cover has 25533 middle-case rectangles; the separately implemented
+cover has 22604. In the latter calculation the exact grouped dual
+is needed on 26 of these rectangles.
+
+Two enumeration methods for the binary projections were implemented.
+Adding one row at a time introduces up to two eligible endpoints,
+whether previously present or fresh. The canonical labelling program nauty \cite{nauty}
+proposes a permutation of the row positions. The program checks
+bijectivity and applies the permutation to the original masks, so
+merging identical resulting states preserves all required data.
+Equal masks retain their multiplicities.
+The other method builds every nontrivial projected component from
+a spanning tree on its eligible vertices, appending repeated edges
+or singleton projections, then takes disjoint unions and adds empty
+projections. Both retain untouched eligible labels for the score
+calculation. The projected signature sets agree through nine binary
+rows, including a set of 57231 signatures at nine. They encode
+the incidence quantities used in the two bounds above.
+The coverage of each geometric cell and the exact payment
+comparisons, rather than these totals by themselves, are the finite
+certificate of Proposition~\ref{prop:local}.
+
+\subsection{Numerical interface of the width checks}
+\label{sub:width-interface}
+
+Here are sufficient statistics and bounds entering the rectangle
+checks. For a fixed $(m,b,h)$, write
+\[
+  r'=\sum_{s_i\ge3}1/s_i,\quad u'=\sum_{s_i\ge3}w(s_i)/s_i,\quad
+  R=m+h/2+r',\quad U_* = h\,w(2)/2+u'.
+\]
+Thus $U=m+U_*$ and the squared-reciprocal sum over nonsingletons
+is at most $J_*=h/4+r'/3$, because $(1/s)^2\le(1/s)/3$
+for $s\ge3$.
+For a first selected position that is a singleton, the remaining
+reciprocal sum is $R-1$, and the remaining squared sum is at most
+$m-1+J_*$. For a nonsingleton first position, the remaining sum
+is at least $(R-1/2)_+$ and the remaining squared sum is at most
+$m+J_*$. Consequently the following lower prices are available:
+\begin{align*}
+ P&\ge m(R-1)_+ + U_*(R-1/2)_+,\\
+ T&\ge m\bigl((R-1)_+^2-(m-1)-J_*\bigr)_+
+       +U_*\bigl((R-1/2)_+^2-m-J_*\bigr)_+.
+\end{align*}
+Here $x_+=\max(x,0)$. The triple identities subtract the diagonal
+after the first position is removed. Only that first position
+is marked. These bounds are valid at every point of a width box
+when the lower corners are used for $R,U_*$ and the
+upper corner for $J_*$. Individual implementations may instead
+use sharper, separately validated width or square-sum bounds.
+
+For $J$ tracked labels and a wider row of width $s\ge3$,
+the log costs before and after erasure are bounded above by
+\[
+  \min(J,s)\log\frac{s}{s-1}
+  \qquad\text{and}\qquad
+  \min(J,s-1)\log\frac{s-1}{s-2},
+\]
+respectively.
+If a support $\alpha/s+\beta w(s)/s+\gamma$ bounds one
+of these costs above at every permitted width, summation
+gives $\alpha r'+\beta u'+N\gamma$ for $N$ rows. A support
+used with merely an upper bound on $N$ must also be valid
+at the zero-contribution point for unused rows. Signed
+slopes can be used, with each affine maximum over a box
+picking the corresponding endpoint. One valid support, or
+the minimum of several upper bounds, gives the larger-row
+part of $C_t$ or of the geometric miss bounds. A certified
+cost $C$ for $J>0$ tracked labels gives miss mean at least
+$Je^{-C/J}$. Lower rational enclosures can be used throughout.
+
+A verifier starts from a box containing the feasible sums,
+checks that the supports used on a leaf are valid for all
+widths, and computes a price lower bound and a mark upper
+bound. It may discard a box only by a valid necessary
+inequality for feasibility. If the box is not certified, it
+is subdivided into closed children whose union is the box.
+Thus touching faces and endpoint values are retained.
+The exact signed comparisons on leaves, not the number of
+leaves, certify the continuum. For example, a logarithm
+can be enclosed via
+\[
+ \log x=2\sum_{j\ge0}\frac{\eta^{2j+1}}{2j+1},
+ \qquad \eta=\frac{x-1}{x+1},\quad x\ge1,
+\]
+with a geometric bound on the positive tail. A nonnegative
+odd Taylor truncation of $e^{-x}$ gives a lower bound for
+$x\ge0$; if needed replace a negative truncation by zero.
+Binomial costs at the resulting rational parameters are
+evaluated exactly. The companion scripts use their own
+specified truncations and grids; the required directions are
+a lower miss parameter, an upper score, and a lower price.
+
+\section{The higher palette sizes}\label{sec:suffix}
+
+The remaining cases of Theorem~\ref{th:main} use results in the
+companion sources. In each row of the following table the endpoint
+assumes a finite simple triangle-free graph and the displayed
+degree bound, with no numerical list premises. Module paths are relative to \src{lean/continuation}, and
+declaration names have common namespace prefix
+\src{TriangleFreeTransition}.
+
+\begin{center}
+\begin{tabular}{@{}ccl@{}}
+\toprule
+Palette $q$ & Degree cap & Lean source and endpoint\\
+\midrule
+41 & 79 & \src{Cap79.lean}, \src{Cap79.cap79}\\
+42 & 81 & \src{Cap81Triples.lean}, \src{Cap81.cap81}\\
+43 & 83 & \src{Cap83DualApplication.lean}, \src{Cap83.cap83}\\
+44 & 85 & \src{UpperGraphEndpoint.lean}, \src{UpperCount.cap85}\\
+$q\ge45$ & $2q-3$ & \src{DeltaReed.lean}, \src{DeltaCount.reedPositiveCap}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For the last row, specialize the stated Lean theorem at
+$D=2q-3\ge87$; its palette $\lfloor D/2\rfloor+2$ is $q$.
+Together with the $q=40$ graph induction these rows give
+Theorem~\ref{th:main}.
+
+These bounds use the same neighbourhood-deletion principle.
+At 41 colours the conditional bound reserves four large rows after
+a binomial comparison on the prefix. One remaining draw can hit
+only one still missing colour; retaining this restriction makes
+the inductive budget close (\src{Cap79Suffix.md}). At 42 and 43
+colours, finite scalar bounds charge the ordered triple and pair
+moments, respectively (\src{Cap81Triples.md} and
+\src{Upper83Counting.md}). At 44 colours the bound uses a
+finite-support mark and an exponential envelope for a convex
+coupon payoff (\src{UpperCount.md}).
+
+For the uniform range $q\ge45$ the companion proof uses the geometric
+mark $w_0(0)=0$, $w_0(s)=(3/16)^{s-1}$ for $s\ge1$.
+Replacing the independent Bernoulli misses by independent Poisson
+variables in convex order gives a bound of $2.29136e^{-(11/16)A}$
+on its mean. To see the Poisson comparison, use the affine chord
+through arguments 0 and 1 for each variable separately. For the
+payoff, raising the mark at zero to $2-3/16$ gives the bound
+$z^{-1}(e^{-(1-z)A}-(1-z)^2e^{-A})$ with $z=3/16$.
+After factoring out $e^{-(11/16)A}$ its maximum is obtained
+by maximizing $(y^2-(1-z)^2y^5)/z$ on $[0,1]$.
+
+With $\ell_0=4.636$, $f_0=.1724$, write $d$ for the root degree
+and use the constants
+\[
+ \begin{gathered}
+ t=53/24,\quad t'=2.43,\quad k=.060525,\quad g_0=.59238,\\
+ a_0=.035852,\quad M_0=.158444,\quad C=2.29136 .
+\end{gathered}
+\]
+The row charge bounds
+$h_t(s)\le g_0+(t-g_0)w_0(s)$ and
+$s(e^{k h_{t'}(s)/s}-1)\le a_0+(M_0-a_0)w_0(s)$
+hold on all positive sizes; from size five onwards the left
+sides decrease and the constant terms suffice. Substituting
+the growth tangent gives the first bound below. For the second,
+$k\le(11/16)e^{-t'}$, so the growth tangent at $t'$ bounds the
+exponential in the geometric-mark estimate by a product of row
+factors. The second row-charge inequality bounds each such
+factor by $1+(a_0+(M_0-a_0)w_0(s_i))/s_i$. Expand the product
+and apply the analogue of Lemma~\ref{lem:deletion}. On a term
+with at least one mark, additional marks can be dropped because
+$w_0\le1$. This gives the lower growth and upper mark bounds
+\begin{align*}
+ \mathcal G(q,d)&= e^{-t}\left((1+t)q-d-\frac d{\ell_0}
+                       (g_0+(t-g_0)f_0)\right),\\
+ \mathcal F(q,d)&= C e^{-k((1+t')q-d)}
+ \left((1-f_0)(1+a_0/\ell_0)^d+
+                     f_0(1+M_0/\ell_0)^d\right).
+\end{align*}
+At $(q,d)=(45,86)$, $\mathcal G>4.6390$ and
+$\mathcal F<.17230$, while $\mathcal G(45,87)>0$.
+When $(q,d)$ increases by $(1,2)$, growth increases and each
+summand of the mark decreases, as
+$e^{-k(t'-1)}(1+M_0/\ell_0)^2<1$.
+For fixed $q$ the worst sub-full degree is $2q-4$.
+This is the uniform step in the companion endpoint.
+
+In particular, actual degrees 78 and 79 use the 41-colour
+endpoint and actual degrees 80 and 81 use the 42-colour endpoint;
+from actual degree 82 the other rows apply on the two parities
+as in Corollary~\ref{cor:reed}.
+
+\section{Reproducibility and formal scope}\label{sec:scope}
+
+The separate certification report records the audit evidence,
+reproduction commands and exact versions. The source snapshot, including
+the proof sources, input data and frozen receipts needed to reproduce the
+computations, is archived and is intended for a forthcoming public
+repository. The report identifies the snapshot by its regular-file
+SHA-256 manifest and records the external dependencies separately.
+File names below are relative to the archived source root.
+
+\begin{center}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.28\linewidth}>{\raggedright\arraybackslash}p{.67\linewidth}@{}}
+\toprule
+Proof input & Main executable sources or formal declaration\\
+\midrule
+Through degree 75 &
+ \src{checks/Cap77NarrowBudget.py};
+ \src{checks/Cap77NarrowBudgetIndependent.py}.
+ \\[3pt]
+Degree 76 with a singleton &
+ \src{checks/Cap77NarrowBinary.py};
+ \src{checks/Cap77PositiveAudit.py};
+ \src{checks/Cap77PositiveAuditShapeMatch.json}.
+ \\[3pt]
+Degree 76 without singletons &
+ \src{checks/Cap77RetainedChord.py};
+ \src{checks/Cap77RetainedChordIndependent.py};
+ formal endpoint \texttt{rawNoSingletons76} in
+ \src{lean/continuation/Cap77ZeroChart.lean}.
+ \\[3pt]
+Growth and arithmetic &
+ \src{checks/Cap77Growth.py};
+ \src{checks/Cap77IntegrationAudit.py}.
+ \\[3pt]
+Certificate coverage &
+ \src{checks/Cap77WidthPlanes.py};
+ \src{checks/Cap77Coverage.py}.
+ \\[3pt]
+Graph transfer and induction &
+ \src{lean/continuation/Cap77RebalancedGraph.lean},
+ \texttt{cap77OfUniformMeans}.
+ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The main degree-77 proof combines mathematical reductions, exact
+finite computation and formal verification. The graph induction
+and the full zero-singleton degree-76 inequality are formalized in
+Lean~4 \cite{lean} with Mathlib \cite{mathlib}. The verification
+pin is Lean 4.37.0-rc1, not the older default toolchain in the source;
+the report gives the precise Mathlib commit and checker versions.
+The raw list statement bounds the sum of marks over all fillings
+by the price times the number of fillings. For positive fibres
+this is equivalent to Proposition~\ref{prop:local}'s normalization;
+an empty list contributes zero to raw sums.
+The endpoint \texttt{cap77OfResidual} in
+\src{lean/continuation/Cap77PositiveResidual22.lean} still takes
+explicit positive-fibre premises at the following local degrees:
+\[
+\begin{array}{c|l}
+65 & m\in\{1,23\}\\
+66\text{--}75 & m=1\ \text{or}\ 12\le m\le23\\
+76 & 12\le m\le22 .
+\end{array}
+\]
+The paper reductions and exact computations in
+Section~\ref{sec:positive} provide those inputs.
+This distinction is substantive: a kernel replay of the conditional
+endpoint does not prove that the local premises have themselves
+been formalized. A separate unconditional Lean result
+\texttt{cap76} in \src{lean/continuation/Cap76Even.lean}
+uses a different budget to give 40 colours at maximum degree at
+most 76; it does not cover actual maximum degree 77. The higher-palette endpoints are separate unconditional
+results as listed in Section~\ref{sec:suffix}.
+
+For orientation, running the coverage script alone reconciles
+the supplied receipt ranges and common prices; it does not
+recompute all underlying inequalities. The histogram and
+positive-singleton checkers regenerate the relevant finite
+comparisons. The executable routines use explicit finite
+families and directed rational arithmetic. Optimizers used to
+propose certificates are not relied upon for accepting a cell.
+Several degree-76 comparisons are sensitive to their constants:
+raising $.00368919$ to $.00368920$ crosses the graph budget,
+and the 40-trial version of the zero-singleton comparison does
+not pay the same price on the all-width-four profile. These are
+controls on insufficient proof estimates, not graph counterexamples.
+The higher-degree theorem leaves the 36 odd caps $5,7,\ldots,75$
+outside its argument. The new signed counting criteria explored at
+some of those caps are not used in this manuscript.
+
+\section*{Research methods and circulation status}
+
+The author directed the project. AI systems generated the mathematical
+derivations, implemented the finite checks and produced the Lean
+formalizations. The proof and certification materials distinguish
+those derivations from the exact computations and kernel checks
+that test them. No human peer review is claimed for this manuscript.
+This version is intended for expert circulation and has not been
+submitted for publication.
+
+\begingroup
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+\bibitem{hoeffding}
+W. Hoeffding, On the distribution of the number of successes in
+independent trials, \emph{Ann. Math. Statist.} \textbf{27}(3) (1956),
+713--721. \doi{10.1214/aoms/1177728178}.
+
+\bibitem{hurley-pirot}
+E. Hurley and F. Pirot, Uniformly random colourings of sparse graphs,
+in \emph{Proc. 55th Annual ACM Symposium on Theory of Computing}
+(STOC 2023), ACM, 2023, pp.\ 1357--1370.
+\doi{10.1145/3564246.3585242}.
+
+\bibitem{kang}
+R. J. Kang and M. Rosenfeld, On Vizing's problem for triangle-free
+graphs, \emph{Electron. J. Combin.} \textbf{32}(4) (2025), \#P4.3.
+\doi{10.37236/12703}.
+Preprint: \href{https://arxiv.org/abs/2309.10876}{arXiv:2309.10876}.
+
+\bibitem{mathlib}
+The mathlib Community, The Lean mathematical library,
+in \emph{Proc. 9th ACM SIGPLAN International Conference on Certified
+Programs and Proofs} (CPP 2020), ACM, 2020, pp.\ 367--381.
+\doi{10.1145/3372885.3373824}.
+
+\bibitem{nauty}
+B. D. McKay and A. Piperno, Practical graph isomorphism, II,
+\emph{J. Symbolic Comput.} \textbf{60} (2014), 94--112.
+\doi{10.1016/j.jsc.2013.09.003}.
+
+\bibitem{molloy}
+M. Molloy, The list chromatic number of graphs with small clique number,
+\emph{J. Combin. Theory Ser. B} \textbf{134} (2019), 264--284.
+\doi{10.1016/j.jctb.2018.06.007}.
+
+\bibitem{lean}
+L. de Moura and S. Ullrich, The Lean 4 theorem prover and programming
+language, in A. Platzer and G. Sutcliffe (eds.),
+\emph{Automated Deduction -- CADE 28},
+Lecture Notes in Computer Science \textbf{12699}, Springer, 2021,
+pp.\ 625--635. \doi{10.1007/978-3-030-79876-5_37}.
+
+\bibitem{reed}
+B. A. Reed, $\omega$, $\Delta$, and $\chi$,
+\emph{J. Graph Theory} \textbf{27}(4) (1998), 177--212.
+\href{https://onlinelibrary.wiley.com/doi/10.1002/\%28SICI\%291097-0118\%28199804\%2927\%3A4\%3C177\%3A\%3AAID-JGT1\%3E3.0.CO\%3B2-K}{Publisher record}.
+
+\bibitem{rosenfeld}
+M. Rosenfeld, Another approach to non-repetitive colorings of graphs
+of bounded degree, \emph{Electron. J. Combin.} \textbf{27}(3) (2020),
+\#P3.43. \doi{10.37236/9667}.
+
+\bibitem{vizing}
+V. G. Vizing, Some unsolved problems in graph theory,
+\emph{Russian Math. Surveys} \textbf{23}(6) (1968), 125--141.
+\doi{10.1070/RM1968v023n06ABEH001252}.
+\end{thebibliography}
+\endgroup
+
+\end{document}

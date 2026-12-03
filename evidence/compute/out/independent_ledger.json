@@ -1,0 +1,37 @@
+{
+  "degree_75_cost": "21549314087/137842000000",
+  "degree_76_cost": "538789823198507/3446050000000000",
+  "degree_76_exact_slack": "94301493/3446050000000000",
+  "rounded_coefficient_countercontrol_excess": "69647/43075625000000",
+  "degree_76_growth_lower": "3094829141/754835092",
+  "degree_77_growth_lower": "11986366603/3019340368",
+  "degree_m_b_triples": 67717,
+  "middle_m_b_h_triples": 12506,
+  "no_singleton_histogram_count_triples": 79079,
+  "first_six_odd_caps": [
+    [
+      40,
+      77
+    ],
+    [
+      41,
+      79
+    ],
+    [
+      42,
+      81
+    ],
+    [
+      43,
+      83
+    ],
+    [
+      44,
+      85
+    ],
+    [
+      45,
+      87
+    ]
+  ]
+}

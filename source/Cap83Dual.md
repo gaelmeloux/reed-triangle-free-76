@@ -1,0 +1,17 @@
+# Why changing the list-size weights alone cannot close the old cap-83 calculation
+
+At 43 colours and sub-full degree 82, the exponential product estimate in the cap-85 proof fails for **every** normalized list-size weight and convex majorant when its moment time is $t'=2.42736$, its product rate is $k=.06231124$ and its conditional envelope rate is $\gamma\ge .70592$. The growth time, activity, mark bound, both affine cost lines and envelope prefactor may all vary. Comparing with either a 43- or a 44-coordinate binomial gives the same obstruction. The quadratic distinct-neighbour estimate uses the same old weight and closes the graph induction. [Old chart](UpperCount.md) · [Quadratic graph theorem](lean/continuation/Cap83DualApplication.lean)
+
+Write $d=82$, $q=43$. Let $w(s)\in[0,1]$ with $w(1)=1$. Assume a nonnegative convex majorant $\phi\ge w$ satisfies $\mathbb E\phi(\operatorname{Bin}(n,x/n))\le C e^{-\gamma x}$ for every $0\le x\le n$, where $n=43$ or 44. Use the growth charge $h_t(1)=t$, $h_t(s)=s^2\log(s/(s-1))-s$ for $s\ge2$. Suppose that $g+bw(s)\ge h_t(s)$ and $a+(M-a)w(s)\ge s(\exp(k h_{t'}(s)/s)-1)$ at every size, with $g,b,a\ge0$ and $M\ge a$. The old scalar closure would require, for some $\ell>0$ and $0\le f\le1$,
+
+$$
+\ell e^t\le (1+t)q-d-\frac d\ell(g+bf),\qquad
+f\ge K\big[(1-f)(1+a/\ell)^d+f(1+M/\ell)^d\big],
+\qquad K=C e^{-k((1+t')q-d)}.
+$$
+
+At mean $x=1.4$, the binomial probabilities satisfy $p_2\ge p_0$. Convexity gives $\phi(0)\ge2\phi(1)-\phi(2)$, so its expected weight is at least $2p_0+p_1$. Consequently $C>2.23$ and $K>.03794$. The moment inequality also implies $K\le f\le1$, so $C<59$. At mean $20$, $p_{20}e^{20\gamma}>160000$, giving $w(20)<\varepsilon=.0004$. The two means constrain the budget for every proposed weight.
+
+Ignoring the nonnegative growth cost gives $\ell\le43e^{-82/43}<7$ by $1+y\le e^y$. Since $M\ge e^{k t'}-1>.16328$ and $f>0$, the moment inequality implies $K(1+M/\ell)^{82}\le1$. The bounds $.03794(1+.16328/4)^{82}>1$ and $.03794(1+.35/7)^{82}>1$ yield $4<\ell<7$ and $M<.35$. The first three terms of $h_t(20)=\sum_{j\ge0}20^{-j}/(j+2)$ give $h_t(20)>.517$. The size-20 moment price exceeds $k h_t(20)$, hence $a>.032$ after subtracting $M\varepsilon$. The growth inequality forces $t>39/43>.517$. Put $H=.517$ and $c=(f-\varepsilon)/(1-\varepsilon)$. Then $0\le c\le1$, $g+b\varepsilon\ge H$, and $g+b\ge t$. Interpolation yields $g+bf\ge (1-c)H+ct$. [Exact binomial and exponential comparisons](checks/cap83_dual.py)
+
+These necessary inequalities are inconsistent. On an interval $L\le\ell\le R$, bound the two moment factors below at $R$, using $K=.03794$, $a=.032$ and $M=.16328$ as lower bounds. Write the resulting two coefficients as $u,v$. The inequality $u(1-f)+vf\le f$ gives $f\ge u/(1+u-v)$ wherever the denominator is positive. Thus the interpolated cost has a lower bound $(1-c_0)H+c_0 t$ with one rational $c_0$ for the interval, since $t\ge H$. Define $B=43-82c_0/R$ and $A=-39-82(1-c_0)H/R$. Growth would require $L e^t\le A+Bt$. For $B>0$ take $z=1-A/B$. Then $A+Bt=B(1+t-z)\le B e^{t-z}$, so $L e^z>B$ rules out every $t$ on that interval. Lean certifies a dyadic cover of $[4,7]$ with rational lower bounds for the exponential. A separate rational computation uses 46 intervals of maximum depth nine, directed rounding and a degree-12 Taylor polynomial. [Lean scalar contradiction](lean/continuation/Cap83Dual.lean) · [MCP, Reed and independent numerical checks](checks/cap83_dual_obstruction.json) · [Kernel replay](checks/cap83_dual_obstruction_kernel.json)

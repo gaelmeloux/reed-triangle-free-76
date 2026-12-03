@@ -1,0 +1,24 @@
+# A marked budget through local degree 75
+
+Let $H=G-v$ in a finite simple triangle-free graph, let $d=|N_G(v)|$, and suppose the inherited deletion bounds at activity $\ell=4.1$ and mark budget $f=.15635$ hold in $H$ for subsets of the neighbourhood. For $d\le75$, the expected mark in a uniform proper 40-colouring of $H$ is at most
+$$
+             \frac{21549314087}{137842000000}=.1563334403665\ldots < .15635.
+$$
+The hypothesis can equivalently be used in the unnormalised inequality, which also applies if $H$ has no colouring. The argument permits arbitrary graph order, exterior lists and overlaps. It leaves the full cap-77 induction dependent on the degree-76 step. [Graph ledger](lean/continuation/Cap77NarrowBudget.lean) · [Conditional list bounds](Cap77Narrow.md)
+
+For a fixed positive exterior fibre, put $s_i=|L_i|$, $x_i=1/s_i$, $y_i=w(s_i)/s_i$ and $U_1=\sum_i y_i$. Let $P=\sum_{i\ne j}y_ix_j$ and $T=\sum_{i,j,k\text{ distinct}}y_ix_jx_k$. Write $Z$ for the expected mark of the number of missing colours under independent draws from these rows. The two rigorously checked prices are
+
+| Degree bound | Fibre hypothesis | Upper bound on $Z$ |
+|---|---|---|
+| 75 | All lists | $.0725+.0057U_1+.001237P+.000004T$ |
+| 76 | At least one singleton row | $.0645+.00757U_1+.001237P+.000004T$ |
+
+To verify the first row, use the original binomial rectangles at singleton counts $0,1,2,11,12,13,14$. The marked binary-row comparison handles counts 15 through 22. Every other count inherits the earlier price. Indeed $U_1\ge m$ from the $m$ singleton rows, so $.0725+.0057U_1\ge .0845$ when $m\ge3$. At degree bound 76 the original rectangles handle $1,2,10,11,12,13$, and the marked comparison handles 14 through 22. All remaining positive singleton counts again inherit the earlier price. For $m\ge27$ that price already exceeds one. Each verification uses an upper limit on the number of nonsingleton lists, so the degree bounds include every smaller degree. [Primary arithmetic](checks/Cap77NarrowBudget.json) · [Independent arithmetic](checks/Cap77NarrowBudgetIndependent.json)
+
+For the graph step, an exterior colouring has multiplicity $M=\prod_i s_i$ in the graph with its root deleted. The first marked deletion gives $\mathbb E U_1\le df/\ell$. For each neighbour $i$, cancelling its width in the assignment count leaves the mark of its available list in $H-i$. The inherited bound controls that mark and the ratio of the two colouring counts. Two and three ordered deletions give $\mathbb E P\le d(d-1)f/\ell^2$ and $\mathbb E T\le d(d-1)(d-2)f/\ell^3$. All three expectations use the filling-weighted graph law. The displayed degree-75 fraction follows by summing the first price. The improvement comes from spending $.012$ less in every fibre on the constant and charging the actual first marked sum. The unconditional contribution of that sum costs at most $.0057\,(75)f/\ell$. [First deletion and signed graph inequality](lean/continuation/Cap77NarrowBudget.lean) · [Ordered pairs](lean/continuation/Cap83DualStar.lean) · [Ordered triples](lean/continuation/Cap81TripleStar.lean)
+
+The **ledger** for the second price at degree 76 is $134264411899/861512500000=.1558473172461\ldots$. This is a bound on its graph-average cost. Its local proof covers the positive-singleton fibres. If a supplemental term of graph cost at most $1/2000$ covers the zero-singleton remainder at this same price, the total would be $.1563473172461\ldots$. The earlier product theorem covers zero-singleton fibres at its own constant and coefficients. A different payment on those fibres requires its own proof or a bound on the signed excess. [Existing product comparison](Cap77Product.md)
+
+Both rectangle checkers run independently with the new coefficients, including every possible number of distinct forced labels and binary rows. The finite domains have a paper interpretation and two exact arithmetic replays. `TriangleFreeTransition.Cap77NarrowBudget.graphPrice` proves the graph implication from the unnormalised conditional inequalities for the actual exterior states. It accepts a signed remainder in each fibre and bounds the weighted sum using `DeletionBudget`. `firstBudget` proves the first marked deletion directly, and `degreeCosts` checks the two numerical target comparisons. [Registry](checks/Cap77NarrowBudgetTargets.json) · [Named Reed audit](checks/Cap77NarrowBudgetAudit.json)
+
+Six independent kernel configurations accepted the freshly compiled source closure under Lean 4.37.0-rc1 and the pinned Mathlib. Nanoda checked 10,913 declarations. Lean MCP accepted the graph application and rejected the claim that the degree-75 coefficients also meet the target at degree 76. [Source replay](checks/Cap77NarrowBudgetKernel.json) · [MCP application and negative control](checks/Cap77NarrowBudgetMCP.json)

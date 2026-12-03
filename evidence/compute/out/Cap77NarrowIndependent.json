@@ -1,0 +1,127 @@
+{
+  "direct": [
+    {
+      "m": 9,
+      "degree": 76,
+      "intervals": 248,
+      "max_depth": 13
+    },
+    {
+      "m": 12,
+      "degree": 74,
+      "intervals": 225,
+      "max_depth": 13
+    },
+    {
+      "m": 16,
+      "degree": 71,
+      "intervals": 765,
+      "max_depth": 21
+    }
+  ],
+  "conditional": [
+    {
+      "m": 17,
+      "degree": 71,
+      "counts": {
+        "prefix": 677,
+        "unit": 306,
+        "incidences": 391
+      },
+      "max_depth": 8
+    },
+    {
+      "m": 18,
+      "degree": 71,
+      "counts": {
+        "prefix": 602,
+        "unit": 378,
+        "incidences": 355
+      },
+      "max_depth": 7
+    },
+    {
+      "m": 19,
+      "degree": 71,
+      "counts": {
+        "prefix": 520,
+        "unit": 458,
+        "incidences": 316
+      },
+      "max_depth": 6
+    },
+    {
+      "m": 20,
+      "degree": 71,
+      "counts": {
+        "prefix": 456,
+        "unit": 546,
+        "incidences": 249
+      },
+      "max_depth": 5
+    },
+    {
+      "m": 21,
+      "degree": 72,
+      "counts": {
+        "prefix": 382,
+        "unit": 670,
+        "incidences": 243
+      },
+      "max_depth": 6
+    },
+    {
+      "m": 22,
+      "degree": 73,
+      "counts": {
+        "prefix": 304,
+        "unit": 807,
+        "incidences": 192
+      },
+      "max_depth": 6
+    },
+    {
+      "m": 23,
+      "degree": 76,
+      "counts": {
+        "prefix": 224,
+        "unit": 993,
+        "incidences": 172
+      },
+      "max_depth": 8
+    },
+    {
+      "m": 24,
+      "degree": 76,
+      "counts": {
+        "prefix": 176,
+        "unit": 1083,
+        "incidences": 87
+      },
+      "max_depth": 3
+    },
+    {
+      "m": 25,
+      "degree": 76,
+      "counts": {
+        "prefix": 107,
+        "unit": 1181,
+        "incidences": 49
+      },
+      "max_depth": 2
+    }
+  ],
+  "controls": {
+    "four_colour_three_row_systems": 3375,
+    "positive_marked_events": 10976,
+    "mean_comparison_control": {
+      "m": 18,
+      "rows": 58,
+      "width": 22,
+      "test_mean": "19/10",
+      "original": 0.5923817571457286,
+      "marked": 0.5864223826269146,
+      "price": 0.5482528925619835
+    }
+  }
+}

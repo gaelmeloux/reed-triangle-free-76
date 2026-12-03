@@ -1,0 +1,245 @@
+[
+  {
+    "command": "python3 -B checks/Cap76Even.py",
+    "expected_receipt": "checks/Cap76Even.json",
+    "result": "identical",
+    "sha256": "8828e462d56f00a8a233fc07ef69bf3e02221f9b43fdbd1cdac9477238875f83",
+    "fresh_output": "out/Cap76Even.json"
+  },
+  {
+    "command": "python3 -B checks/Cap76EvenIndependent.py",
+    "expected_receipt": "checks/Cap76EvenIndependent.json",
+    "result": "identical",
+    "sha256": "03a29341a49c1332b8ea4e7b7fe7596ecabc297906804f5be7a1d87fd2bf4171",
+    "fresh_output": "out/Cap76EvenIndependent.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77SplitMark.py",
+    "expected_receipt": "checks/Cap77SplitMark.json",
+    "result": "identical",
+    "sha256": "b14368ebf2a95a32c7b021d872645f13bd8433a3b80f0bbf928087a798be3e7f",
+    "fresh_output": "out/Cap77SplitMark.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77Narrow.py",
+    "expected_receipt": "checks/Cap77Narrow.json",
+    "result": "identical",
+    "sha256": "e774b2bac8e5a02f5c43e2e7c39ac0254cf1a4f9380afebf37c333568a3d0cdb",
+    "fresh_output": "out/Cap77Narrow.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77NarrowIndependent.py",
+    "expected_receipt": "checks/Cap77NarrowIndependent.json",
+    "result": "identical",
+    "sha256": "147c8426015db6c6cc2dbaa5a302ed9c62dba19c3d04494167c5a6dbf9e925e6",
+    "fresh_output": "out/Cap77NarrowIndependent.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77NarrowBudget.py",
+    "expected_receipt": "checks/Cap77NarrowBudget.json",
+    "result": "identical",
+    "sha256": "333336e510de26a01a0b49cebee65f4da70f65d4e93773fa3d41b717d83777d2",
+    "fresh_output": "out/Cap77NarrowBudget.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77NarrowBudgetIndependent.py",
+    "expected_receipt": "checks/Cap77NarrowBudgetIndependent.json",
+    "result": "identical",
+    "sha256": "46628db075ab1b139cb3bb9a5735a1671105f447a78901a3bb070613c806f636",
+    "fresh_output": "out/Cap77NarrowBudgetIndependent.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77NarrowTilt.py",
+    "expected_receipt": "checks/Cap77NarrowTilt.json",
+    "result": "identical",
+    "sha256": "48aa2dde9979917ec0ead081125174424e716f9413945841f5ba6a1267b2b3ab",
+    "fresh_output": "out/Cap77NarrowTilt.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77NarrowTiltIndependent.py",
+    "expected_receipt": "checks/Cap77NarrowTiltIndependent.json",
+    "result": "identical",
+    "sha256": "b9583bda89cf246c0901b924c4c3f808fa82a813f57a2a984786b1d9048da071",
+    "fresh_output": "out/Cap77NarrowTiltIndependent.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77RowBalance.py",
+    "expected_receipt": "checks/Cap77RowBalance.json",
+    "result": "identical",
+    "sha256": "6fa9b11118d3d8a50158fa1b263d1b07dbf124d5dbbf31862f2fc6f337cc6e10",
+    "fresh_output": "out/Cap77RowBalance.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77RowBalanceIndependent.py",
+    "expected_receipt": "checks/Cap77RowBalanceIndependent.json",
+    "result": "identical",
+    "sha256": "952cd413ad84af367fd240d524bd03da60ba0c1902787e93a466055768197eff",
+    "fresh_output": "out/Cap77RowBalanceIndependent.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77ProductIndependent.py",
+    "expected_receipt": "checks/Cap77ProductIndependent.json",
+    "result": "identical",
+    "sha256": "497ae12112955c6e02114f411fb32bd56a2e67371caa019abd8bb29292643719",
+    "fresh_output": "out/Cap77ProductIndependent.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77NarrowBinary.py",
+    "expected_receipt": "checks/Cap77NarrowBinary.json",
+    "result": "pending"
+  },
+  {
+    "command": "python3 -B checks/Cap77PositiveAudit.py --all",
+    "expected_receipt": "checks/Cap77PositiveAudit.json",
+    "result": "identical",
+    "sha256": "97c08521419c158cfd2c153a6cf94762f874a04f82fd04b575de312156589219",
+    "fresh_output": "out/Cap77PositiveAudit.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77PositiveAudit.py --controls",
+    "expected_receipt": "checks/Cap77PositiveAuditControls.json",
+    "result": "identical",
+    "sha256": "32e43e606057c820e4f03791e916fcb9bfb8b7a60d5b6a5ef6b539e4c0c8cea3",
+    "fresh_output": "out/Cap77PositiveAuditControls.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77PositiveAudit.py --shapes 9",
+    "expected_receipt": "checks/Cap77PositiveAuditShapes.json",
+    "result": "identical",
+    "sha256": "0d73888773b30e97e0a9c4e18073da7f6faf6ccbaf5844bf6300cc0bf8b3c792",
+    "fresh_output": "out/Cap77PositiveAuditShapes.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77PositiveAudit.py --compare-primary-shapes --shapes 9",
+    "expected_receipt": "checks/Cap77PositiveAuditShapeMatch.json",
+    "result": "identical",
+    "sha256": "bf5b112b61863b9d6eadf6f070c6b8544ef0f587b96147f263b6e8fbe6f2070f",
+    "fresh_output": "out/Cap77PositiveAuditShapeMatch.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77RetainedChord.py",
+    "expected_receipt": "checks/Cap77RetainedChord.json",
+    "result": "identical",
+    "sha256": "cde51ddc4ce2e0153da3479680fda8481ba6243a67850179ed94dd6fe65cfd5f",
+    "fresh_output": "out/Cap77RetainedChord.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77RetainedChordIndependent.py",
+    "expected_receipt": "checks/Cap77RetainedChordIndependent.json",
+    "result": "identical",
+    "sha256": "eb73c482c6179e8c630b888ff9c61ec7884636db100f105b58154b35d9b6227a",
+    "fresh_output": "out/Cap77RetainedChordIndependent.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77WidthPlanes.py",
+    "expected_receipt": "checks/Cap77WidthPlanes.json",
+    "result": "identical",
+    "sha256": "5b2b86458b8571311c9732aa234f10b914eff1178da8e458da470490ad2f2edc",
+    "fresh_output": "out/Cap77WidthPlanes.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77RebalancedGraphAlgebra.py",
+    "expected_receipt": "checks/Cap77RebalancedGraphAlgebra.json",
+    "result": "identical",
+    "sha256": "afbd25f57dd3e98e46f7026631deafd1693d1b53cb882ce452f73c93e06944e2",
+    "fresh_output": "out/Cap77RebalancedGraphAlgebra.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77Growth.py",
+    "expected_receipt": "checks/Cap77Growth.json",
+    "result": "identical",
+    "sha256": "9d47c24b170744612d3dbc4a50170a62b3ccf1f9bf8fdc059e863d1c7a574d41",
+    "fresh_output": "out/Cap77Growth.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77MarkedMiss.py",
+    "expected_receipt": "checks/Cap77MarkedMiss.json",
+    "result": "identical",
+    "sha256": "ad8310ce3d042ae04d51ea4e63564df0d696109388bafb3e8204aa43ea9dfb17",
+    "fresh_output": "out/Cap77MarkedMiss.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77IntegrationAudit.py",
+    "expected_receipt": "checks/Cap77IntegrationAudit.json",
+    "result": "identical",
+    "sha256": "2478ede2b2f886316d7657b2ec5fb41ed9dc152241a3f7d86b8ee8f4e1f90d46",
+    "fresh_output": "out/Cap77IntegrationAudit.json"
+  },
+  {
+    "command": "python3 -B checks/Cap77Coverage.py",
+    "expected_receipt": "checks/Cap77Coverage.json",
+    "result": "identical",
+    "sha256": "ebf8e40a940ec8715641f7699b00e49bcce3d3c796d39e774c18182b5c9c7f2e",
+    "fresh_output": "out/Cap77Coverage.json"
+  },
+  {
+    "command": "python3 -B checks/cap79_suffix.py",
+    "expected_receipt": "checks/cap79_suffix.json",
+    "result": "identical",
+    "sha256": "919e2c646c097e69c7ab8b148e33ef8f0abd1517caf8607528952a4b410a0d10",
+    "fresh_output": "out/cap79_suffix.json"
+  },
+  {
+    "command": "python3 -B checks/cap79_suffix_independent.py",
+    "expected_receipt": "checks/cap79_suffix_independent.json",
+    "result": "identical",
+    "sha256": "56b089af9fec57fb5ce56d05cffdadae9f97363db98901c8c172b2cfbb1ce32b",
+    "fresh_output": "out/cap79_suffix_independent.json"
+  },
+  {
+    "command": "python3 -B checks/cap81_triples.py",
+    "expected_receipt": "checks/cap81_triples.json",
+    "result": "identical",
+    "sha256": "ad135c93f6a3bea7b39af3f222df2e5288c1807a073fa16fa62c542d31b58218",
+    "fresh_output": "out/cap81_triples.json"
+  },
+  {
+    "command": "python3 -B checks/cap81_independent.py",
+    "expected_receipt": "checks/cap81_independent.json",
+    "result": "identical",
+    "sha256": "8456467fcdaa24a856bd8ae2e0734a94e2a683b00e9ae78a4f1dbc416456046b",
+    "fresh_output": "out/cap81_independent.json"
+  },
+  {
+    "command": "python3 -B checks/cap83_dual.py",
+    "expected_receipt": "checks/cap83_dual.json",
+    "result": "passed; no retained same-name baseline",
+    "sha256": "addc0248ad6f9d22adf390efe46e2601cfa37ac32f9a121813e1cce0d49b8e85",
+    "fresh_output": "out/cap83_dual.json"
+  },
+  {
+    "command": "python3 -B checks/cap85_independent.py",
+    "expected_receipt": "checks/cap85_independent.json",
+    "result": "identical",
+    "sha256": "95442f05691c36d842f1270c1ca298b9db616ad037c08b4a2c29622a13def0e8",
+    "fresh_output": "out/cap85_independent.json"
+  },
+  {
+    "command": "python3 -B checks/upper83_count.py",
+    "expected_receipt": "checks/upper83_count.json",
+    "result": "identical",
+    "sha256": "0a24662edfb94eab943c589b3a325ec120043a9cb53117853f966111b538449f",
+    "fresh_output": "out/upper83_count.json"
+  },
+  {
+    "command": "python3 -B checks/next_audit_count.py",
+    "expected_receipt": "checks/next_audit_count.json",
+    "result": "identical",
+    "sha256": "cba6c051c7f8b6ed55b1b785da773bad251d77480f03f6e5f04200bd3e5b0c91",
+    "fresh_output": "out/next_audit_count.json"
+  },
+  {
+    "command": "python3 -B checks/distribution_audit.py",
+    "expected_receipt": "checks/distribution_audit.json",
+    "result": "identical",
+    "sha256": "d863a4c321890a16bf186c89db66e7a7ecf029e98bd0fc44766c6643a631315c",
+    "fresh_output": "out/distribution_audit.json"
+  },
+  {
+    "command": "python3 -B checks/convex_occupancy.py",
+    "expected_receipt": "checks/convex_occupancy.json",
+    "result": "identical",
+    "sha256": "012b9fbb53bb04f9a0f25047dec7edb0ce021a85f3bbaf916c5eb5b95c3353ba",
+    "fresh_output": "out/convex_occupancy.json"
+  }
+]

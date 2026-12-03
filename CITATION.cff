@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite this circulation manuscript and identify the release."
+type: software
+title: "Reed’s bound for triangle-free graphs of maximum degree at least 76: verification materials"
+authors:
+  - family-names: Meloux
+    given-names: Gaël
+version: "1.0-circulation"
+repository-code: "https://github.com/gaelmeloux/reed-triangle-free-76"
+preferred-citation:
+  type: manuscript
+  title: "Reed’s bound for triangle-free graphs of maximum degree at least 76"
+  authors:
+    - family-names: Meloux
+      given-names: Gaël
+  year: 2026
+  notes: "Revision 2, 2 December 2026. Manuscript for specialist circulation, not submitted. Mathematical results obtained using AI tools only."

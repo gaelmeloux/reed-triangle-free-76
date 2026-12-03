@@ -1,0 +1,272 @@
+[
+  {
+    "degree": 75,
+    "domain_excluding": [],
+    "refined": [
+      {
+        "m": 0,
+        "degree": 75,
+        "intervals": 107,
+        "max_depth": 14
+      },
+      {
+        "m": 1,
+        "degree": 75,
+        "intervals": 31,
+        "max_depth": 7
+      },
+      {
+        "m": 2,
+        "degree": 75,
+        "intervals": 21,
+        "max_depth": 6
+      },
+      {
+        "m": 11,
+        "degree": 75,
+        "intervals": 27,
+        "max_depth": 6
+      },
+      {
+        "m": 12,
+        "degree": 75,
+        "intervals": 39,
+        "max_depth": 7
+      },
+      {
+        "m": 13,
+        "degree": 75,
+        "intervals": 64,
+        "max_depth": 9
+      },
+      {
+        "m": 14,
+        "degree": 75,
+        "intervals": 272,
+        "max_depth": 15
+      },
+      {
+        "m": 15,
+        "degree": 75,
+        "counts": {
+          "prefix": 697,
+          "unit": 300,
+          "incidences": 409
+        },
+        "max_depth": 8
+      },
+      {
+        "m": 16,
+        "degree": 75,
+        "counts": {
+          "prefix": 595,
+          "unit": 384,
+          "incidences": 346
+        },
+        "max_depth": 6
+      },
+      {
+        "m": 17,
+        "degree": 75,
+        "counts": {
+          "prefix": 521,
+          "unit": 460,
+          "incidences": 297
+        },
+        "max_depth": 5
+      },
+      {
+        "m": 18,
+        "degree": 75,
+        "counts": {
+          "prefix": 441,
+          "unit": 566,
+          "incidences": 245
+        },
+        "max_depth": 5
+      },
+      {
+        "m": 19,
+        "degree": 75,
+        "counts": {
+          "prefix": 383,
+          "unit": 663,
+          "incidences": 195
+        },
+        "max_depth": 4
+      },
+      {
+        "m": 20,
+        "degree": 75,
+        "counts": {
+          "prefix": 313,
+          "unit": 765,
+          "incidences": 152
+        },
+        "max_depth": 3
+      },
+      {
+        "m": 21,
+        "degree": 75,
+        "counts": {
+          "prefix": 254,
+          "unit": 868,
+          "incidences": 107
+        },
+        "max_depth": 3
+      },
+      {
+        "m": 22,
+        "degree": 75,
+        "counts": {
+          "prefix": 184,
+          "unit": 978,
+          "incidences": 69
+        },
+        "max_depth": 2
+      }
+    ],
+    "inherited": 62,
+    "price": "21549314087/137842000000",
+    "reserved_product": "0",
+    "slack": "2282613/137842000000"
+  },
+  {
+    "degree": 76,
+    "domain_excluding": [
+      0
+    ],
+    "refined": [
+      {
+        "m": 1,
+        "degree": 76,
+        "intervals": 94,
+        "max_depth": 11
+      },
+      {
+        "m": 2,
+        "degree": 76,
+        "intervals": 38,
+        "max_depth": 8
+      },
+      {
+        "m": 10,
+        "degree": 76,
+        "intervals": 27,
+        "max_depth": 6
+      },
+      {
+        "m": 11,
+        "degree": 76,
+        "intervals": 37,
+        "max_depth": 7
+      },
+      {
+        "m": 12,
+        "degree": 76,
+        "intervals": 53,
+        "max_depth": 8
+      },
+      {
+        "m": 13,
+        "degree": 76,
+        "intervals": 107,
+        "max_depth": 10
+      },
+      {
+        "m": 14,
+        "degree": 76,
+        "counts": {
+          "prefix": 727,
+          "unit": 266,
+          "incidences": 538
+        },
+        "max_depth": 9
+      },
+      {
+        "m": 15,
+        "degree": 76,
+        "counts": {
+          "prefix": 643,
+          "unit": 345,
+          "incidences": 380
+        },
+        "max_depth": 7
+      },
+      {
+        "m": 16,
+        "degree": 76,
+        "counts": {
+          "prefix": 547,
+          "unit": 432,
+          "incidences": 309
+        },
+        "max_depth": 6
+      },
+      {
+        "m": 17,
+        "degree": 76,
+        "counts": {
+          "prefix": 475,
+          "unit": 515,
+          "incidences": 271
+        },
+        "max_depth": 5
+      },
+      {
+        "m": 18,
+        "degree": 76,
+        "counts": {
+          "prefix": 416,
+          "unit": 605,
+          "incidences": 220
+        },
+        "max_depth": 4
+      },
+      {
+        "m": 19,
+        "degree": 76,
+        "counts": {
+          "prefix": 338,
+          "unit": 723,
+          "incidences": 168
+        },
+        "max_depth": 3
+      },
+      {
+        "m": 20,
+        "degree": 76,
+        "counts": {
+          "prefix": 275,
+          "unit": 830,
+          "incidences": 125
+        },
+        "max_depth": 3
+      },
+      {
+        "m": 21,
+        "degree": 76,
+        "counts": {
+          "prefix": 212,
+          "unit": 935,
+          "incidences": 84
+        },
+        "max_depth": 2
+      },
+      {
+        "m": 22,
+        "degree": 76,
+        "counts": {
+          "prefix": 147,
+          "unit": 1040,
+          "incidences": 56
+        },
+        "max_depth": 2
+      }
+    ],
+    "inherited": 61,
+    "price": "134264411899/861512500000",
+    "reserved_product": "1/2000",
+    "slack": "1155613/430756250000"
+  }
+]

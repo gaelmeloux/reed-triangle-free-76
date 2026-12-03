@@ -1,0 +1,20 @@
+{
+  "palette": 44,
+  "cap": 85,
+  "subfull_degree": 84,
+  "growth_lower": 4.624260373709903,
+  "full_degree_growth_lower": 4.494100456765718,
+  "moment_upper": 0.16850284008440106,
+  "smallest_nonsingleton_growth_charge_slack": 1.8438421876233107e-07,
+  "smallest_moment_charge_slack": 7.677144517010844e-08,
+  "upper_bounds_at_the_three_stationary_brackets": [
+    2.324945664996945,
+    2.2352483426474623,
+    2.3249900134109147
+  ],
+  "prefactor": "5813/2500",
+  "mean_interval": [
+    0,
+    44
+  ]
+}

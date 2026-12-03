@@ -1,0 +1,311 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,xcolor}
+\usepackage{fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{}
+\IfFontExistsTF{Menlo}{\setmonofont{Menlo}[Scale=MatchLowercase]}{}
+\usepackage{hyperref}
+\usepackage{fancyvrb}
+\definecolor{ink}{HTML}{183348}
+\definecolor{link}{HTML}{165775}
+\hypersetup{colorlinks=true,linkcolor=link,urlcolor=link,pdftitle={Triangle-free Reed: certification and reproduction report}}
+\makeatletter
+\g@addto@macro\UrlBreaks{\do\A\do\B\do\C\do\D\do\F\do\G\do\I\do\K\do\L\do\M\do\N\do\P\do\R\do\S\do\T\do\U\do\W\do\Z}
+\makeatother
+\newcommand{\file}[1]{\nolinkurl{#1}}
+\newcommand{\capk}[2]{Cap #1, #2 colours}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+{\color{ink}\LARGE\bfseries Triangle-free Reed\\[3pt]
+Certification and reproduction report\par}
+\vspace{4pt}
+{\large Ordinary vertex colouring at actual maximum degree at least 76\par}
+{\small Supplement to the research manuscript of Ga\"el Meloux \quad|\quad 2 December 2026 (UTC)\par}
+\vspace{9pt}
+\hrule
+\vspace{6pt}
+\textbf{Verdict.} The computer-assisted proof of the ordinary-colouring
+threshold survives the adversarial reading and independent exact numerical
+replay. At actual degree 77 it remains a hybrid proof: the local inequalities
+that complete it are not all established inside Lean. The accompanying
+evidence distinguishes fresh checks from archived verification.
+
+
+\section{Claim and verification boundary}
+For a finite simple triangle-free graph \(G\) with actual maximum degree
+\(D\), the claim under review is
+\[
+D\ge76\quad\Longrightarrow\quad \chi(G)\le\lfloor D/2\rfloor+2.
+\]
+There is no bound on graph order. The statement concerns ordinary vertex
+colouring, not list or correspondence colouring. The maximum-degree cap
+\(\Delta(G)\le77\) with 40 colours covers both actual degrees 76 and 77.
+The caps 79 and 81 cover actual degrees 78--79 and 80--81, with 41 and 42
+colours respectively. The general upper continuation begins at actual degree
+82. The unconditional cap-76 result gives 40 colours at actual degree 76
+without using the cap-77 calculations. Odd caps 5 through 75 remain open in
+this project; priority is outside the audit scope.
+
+At cap 77 the Lean graph endpoint takes universally quantified \emph{local
+list inequalities} as inputs for the remaining sectors. The submitted
+mathematical argument supplies them with written reductions and exact
+computations. A source build or an export replay proves the type displayed
+by Lean, including all its premises; it cannot upgrade those inputs to
+Lean theorems. Independently verified finite computations do not, by
+themselves, certify the reduction from arbitrary list systems to their
+numerical domains.
+
+\section{Fresh audit}
+\textbf{Mathematical audit.} No invalid decisive implication or counterexample
+was found. The audit checked the even/odd degree bridge, cancellation of
+reciprocal list widths against true filling counts, and absence of
+circularity in the marked induction. Every recursive root required for the
+growth invariant has lost a neighbour and so is below full cap 77. The script
+\file{exact_adversarial_controls.py} tested 680 small coupon-comparison
+instances in exact arithmetic, including every
+choice of retained row, and structured 40-colour profiles at boundary
+degrees. These are attempts to falsify the argument, not exhaustive
+colouring tests.
+
+\textbf{Numerical replay.} The independent positive-singleton
+checker at degree 76 reproduced its archived output byte for byte: 22,604
+accepted middle-sector boxes accounting for 12,506 integer triples. The
+smaller singleton counts and the inherited sectors were checked separately. Both
+independent no-singleton histogram replays covered 79,079 count triples
+and reproduced their receipts (180,719 and 224,761 intervals), and the
+separate supporting-plane verifier checked all 668 leaves. The primary and
+independently generated binary projection signatures agree through nine
+binary rows, including 57,231 signatures at nine. Both lower-degree budget
+implementations and their inherited counting receipts were rerun, as were
+both cap-79 and both cap-81 rational checks. Independent re-derivation
+reproduced the exact degree-76 slack. Five deliberate changes to coverage
+inputs were rejected, including a missing width leaf and an increase in the
+first-mark price. In total, 33 fresh numerical receipts were
+byte-identical to their archived counterparts. A separate cap-83 run
+accepted 46 leaves without a same-name receipt for comparison. The
+duplicate primary positive cover was still running at the audit cutoff;
+the complete independent cover had already passed twice.
+
+\clearpage
+\textbf{Lean: retained export.} The historical cap-77 residual closure was
+authenticated by its uncompressed SHA-256 digest and freshly accepted by
+Nanoda (34,566 declarations), con-ron, and the Lean paranoid checker.
+The replay checked proof terms;
+Nanoda used a hard allowlist of the three named axioms. The export has the
+same residual premises as the source endpoint.
+\begin{center}
+{\ttfamily\small c715703d0f9724a607db1e05cf27b68f56a7ecfe9d59b7a0afaef84134026654}
+\end{center}
+
+\textbf{Lean: staged source build.} Five endpoint modules (caps 76, 77,
+79, 81 and the suffix from 82) were freshly compiled. The first three
+compiled object hashes matched archived receipts. The staged build used
+90 retained local dependencies, of which 57 were matched to archived
+object hashes, 26 had matching adjacent sources, and seven lacked an
+object pin. Adjacent-source equality is not a compiled-object identity
+check. The fresh assembly printed and checked all five endpoint types,
+the unconditional \file{Audit.reedFrom78}, and the implication
+\file{Audit.reedFrom76_if_cap77}. Only the three axioms listed below
+appeared in these declarations. The staged assembly also passed
+\file{leanchecker}. Applying the residual endpoint at cap 77 with its
+local premises succeeded. Raising the cap to 78, or attempting to obtain
+\file{Colorable 40} without those premises, was rejected. This run is not
+an all-fresh dependency rebuild.
+
+\textbf{Lean: new export from the staged assembly.}
+The seven-target proof closure exported from this assembly has
+277,058,992 bytes and SHA-256:
+\begin{center}
+{\ttfamily\small 84115c28f7c85a785275e73d37eb3edece89d50b20e3231d67291b2fb689696b}
+\end{center}
+The independent replay of this combined export had not completed at the
+report cutoff. The optional all-source dependency build was stopped
+after 33 of 95 local modules had been rebuilt and checked; an extra
+lean4lean run on the historical export was also interrupted. Neither
+interruption is counted as a pass or as a rejection.
+
+
+
+\section{Lean declaration and receipt map}
+Paths below are relative to the source package. Continuation declarations
+use the prefix \file{TriangleFreeTransition}. A prior receipt is evidence
+shipped with the source, not a run attributed to this audit.\par
+\begingroup\footnotesize
+\begin{tabular}{@{}P{0.18\linewidth}P{0.35\linewidth}P{0.40\linewidth}@{}}
+\toprule
+Claim & Declaration suffix & Prior receipt in \file{checks/}\\
+\midrule
+\capk{76}{40} & \file{Cap76Even.cap76} & \file{Cap76EvenKernel.json}\\
+Cap 77, zero-singleton sector & \file{Cap77ZeroChart.rawNoSingletons76} & \file{Cap77ZeroChartKernel.json}; \file{Cap77ZeroChartRetained.json}\\
+Cap 77, narrowed premises & \file{Cap77PositiveResidual22.cap77OfResidual} & \file{Cap77PositiveResidual22CoreKernel.json}\\
+\capk{79}{41} & \file{Cap79.cap79} & \file{cap79_graph_kernel.json}\\
+\capk{81}{42} & \file{Cap81.cap81} & \file{cap81_triples_kernel.json}\\
+Actual degree 82+ & \file{Cap83.reedAtMaximum} & \file{cap83_dual_kernel.json}\\
+\bottomrule
+\end{tabular}
+\endgroup
+
+For cap 77 the current wrapper only assumes the raw payment inequality on
+positive fibres in the following ranges. Here \(d\) is the degree of the
+root, and \(m\) is the number of singleton lists at its neighbours.
+\[
+\begin{array}{c|l|l}
+ d & m & \text{price}\\\hline
+ 65 & 1\text{ or }23 & \text{lower}\\
+ 66\text{--}75 & 1\text{ or }12\text{--}23 & \text{lower}\\
+ 76 & 12\text{--}22 & \text{upper}
+\end{array}
+\]
+The raw inequality sums the missed-colour mark over all list fillings
+and bounds it by the applicable price times the number of fillings:
+\(\sum_{g\in\mathcal F}w(X(g))\le pM\), where \(\mathcal F\) is the set of fillings and \(M\) its size.
+There are 132 lower-price pairs and 11 upper-price pairs. Each
+pair quantifies over all admissible list incidence patterns, rather than
+over one computed profile. The imported Lean sectors discharge the
+remaining cases, including empty fibres of zero mass.
+The older \file{Cap77ZeroChart.cap77OfLowAndSingleton} assumes the entire
+lower and upper-positive laws after discharging the upper no-singleton law.
+
+The archived axioms for the endpoints are
+\file{propext}, \file{Classical.choice}, and \file{Quot.sound}.
+Archived evidence is not uniform across targets: the latest cap-77 wrapper
+has an assembled core check with Nanoda (34,566 declarations), while the
+archived broader zero-singleton endpoint has receipts for six checking
+configurations on both a source-rebuilt and a retained export. A reported
+declaration count is a count in an exported transitive environment, not a
+count of independent theorems or independent implementations.
+
+\section{Cap-77 computational evidence}
+\textbf{Graph transfer.} A proper colouring outside the root and its
+neighbours contributes \(M=\prod_i s_i\) fillings, where \(s_i\) is the
+width of row \(i\). An exterior word must be weighted by \(M\), rather
+than averaged uniformly across distinct exterior words. Conditional on a
+positive fibre its rows are independent, since the neighbours form an
+independent set. For the common marked target \(0.15635\), the lower and
+upper graph budgets claimed by the package are
+\[
+\frac{21549314087}{137842000000}
+\quad\text{and}\quad
+\frac{538789823198507}{3446050000000000}.
+\]
+At local degree 76 the exact slack is
+\(94301493/3446050000000000\). At local degree 77 only positive growth is
+needed. The finite payment routines evaluate inequalities on list-width and
+incidence data, not colourings of all graphs of bounded order.
+
+\textbf{Coverage structure.} In the older complete hybrid proof, lower
+degrees use rational subdivisions for all feasible singleton counts. At
+degree 76 every positive fibre belongs either to the no-singleton sector or
+the nonzero-singleton sector. In the first sector a retained draw reduces
+the convex comparison from 40 to 39 trials; the Lean chart checks the
+support inequalities for every width on each covered leaf. In the second
+sector the local proof tracks the number of distinct forced labels and the
+number of binary rows; the difficult profiles retain the incidences on
+eligible colours. The archived producer and independent checker use
+different subdivisions, and their projected-signature enumeration uses
+row insertion and a spanning-tree construction, respectively. Matching
+receipt counts is useful as a regression check; it is weaker than
+re-computing each inequality or proving the coverage map.\par
+
+\begingroup\footnotesize
+\begin{tabular}{@{}P{0.18\linewidth}P{0.38\linewidth}P{0.37\linewidth}@{}}
+\toprule
+Purpose & Evidence in \file{checks/} & What to examine\\
+\midrule
+Graph budgets and weighting & \file{Cap77IntegrationAudit.py}; \file{Cap77RebalancedGraphAlgebra.py} & Exact coefficients, ordered distinct row counts, all-orders product, fibre weights\\
+Lower-price cases & \file{Cap77NarrowBudget.py}; \file{Cap77NarrowBudgetIndependent.py} & All lower-degree rows with one applicable price\\
+Upper, no singleton & \file{Cap77WidthPlanes.py}; \file{Cap77RetainedChord.py}; \file{Cap77RetainedChordIndependent.py} & 668 supporting-plane leaves or direct width covers; all widths 2--40\\
+Upper, singleton present & \file{Cap77NarrowBinary.py}; \file{Cap77PositiveAudit.py}; \file{Cap77PositiveAuditShapeMatch.json} & Integer profiles, projected incidence, and exact margin\\
+Integration & \file{Cap77Coverage.py}; \file{Cap77Coverage.json} & Agreement of supplied receipts and domain ledgers; not a replay of every producer\\
+\bottomrule
+\end{tabular}
+\endgroup
+
+A useful negative control must falsify a specific invalid extension, not the
+main theorem. The archived controls include the use of the wrong graph
+budget at degree 76, adding one unit of \(10^{-8}\) to the first-mark
+coefficient, replacing 39 trials by 40 in the specified width-four
+comparison, and weighting unequal exterior fibres uniformly.
+
+\section{Reproducing from the source package}
+To reproduce rather than inspect the results, request the frozen inputs
+from the author: this exact source and receipt tree, the regular-file
+manifest, the pinned toolchain and Mathlib dependency list, and the audit
+scripts and transcripts. The companion PDFs alone do not contain those
+inputs. Run the following in a disposable copy of the source tree. The
+Python scripts may regenerate receipts adjacent to their sources; keep
+the reference files for comparison. Python 3.10 or later
+with assertions enabled is needed for the listed driver. Build-specific
+prerequisites and original-source dependencies are in \file{checks/pins.json}
+and \file{REUSABLE_RESULTS.md}. The certification pin is Lean
+\file{4.37.0-rc1} (use the explicit binary). The pinned Mathlib revision is:
+\begin{center}
+{\ttfamily\small 31ce06eaadf4a200c0e1407c5f10953cf606b8f8}
+\end{center}
+The root \file{lean-toolchain} contains an older version; use an explicit
+certification toolchain instead. An export replay and a fresh rebuild are
+separate experiments.
+
+\begin{Verbatim}[fontsize=\footnotesize]
+python3 -B checks/Cap77Coverage.py
+python3 -B checks/Cap77WidthPlanes.py
+python3 -B checks/Cap77IntegrationAudit.py
+
+# BIN: pinned Lean/checker bin directory; MATHLIB: pinned built checkout.
+# ORIGINAL: legacy module sources if needed by the selected registry.
+# OUT: an existing writable directory for fresh audit receipts.
+for registry in Cap76EvenTargets Cap77ZeroChartTargets \
+  Cap77PositiveResidual22Targets cap79_graph_targets \
+  cap81_triples_targets cap83_dual_targets; do
+  python3 -B checks/next_audit_lean.py --bin "$BIN" --mathlib "$MATHLIB" \
+    --original "$ORIGINAL" --registry "checks/$registry.json" \
+    --record "$OUT/$registry.json" --jobs 2
+done
+\end{Verbatim}
+The numerical producers and separate auditors should be run in addition to
+the three integration commands above. Where pinned nauty and the project's
+Python dependencies are installed, the principal positive-sector commands
+are:
+\begin{Verbatim}[fontsize=\footnotesize]
+python3 -B checks/Cap77NarrowBudget.py
+python3 -B checks/Cap77NarrowBudgetIndependent.py
+python3 -Bu checks/Cap77NarrowBinary.py
+python3 -B checks/Cap77PositiveAudit.py --all
+python3 -B checks/Cap77PositiveAudit.py --controls
+python3 -B checks/Cap77PositiveAudit.py --compare-primary-shapes --shapes 9
+\end{Verbatim}
+Compare actual receipts with the archived JSON. The primary projection
+generator calls a C helper; the separate enumeration uses NetworkX and
+NumPy, with analytical bounds checked by exact arithmetic. The numerical
+replay used Python 3.13.5, nauty 2.9.3, SciPy 1.18.1, NumPy 2.5.5,
+and NetworkX 3.7. The handoffs
+identify which runs regenerate covers and which compare previously
+generated certificates. The main navigation points are \file{Cap77.md}, \file{Cap79Suffix.md},
+\file{REUSABLE_RESULTS.md}, and
+\file{handoffs/cap77-positive-middle-prices-2026-12-02.md}.
+The full-check driver builds in a temporary directory, verifies source pins,
+prints the axiom closure and runs multiple checkers on the export. An
+authenticated existing export should match its stated hash. A fresh export
+may legitimately serialize some information in a different order; check
+the declaration types, source pins, axiom closure and success status
+rather than requiring byte equality across platforms. The audit's new
+artifacts include \file{replay_manifest.json}, which records the
+individual numerical commands and comparisons, and \file{assembly.log},
+which records the freshly checked endpoint types. The original source
+files and the frozen archived receipts were not overwritten.
+
+The snapshot is identified by the SHA-256 digest of its regular-file
+manifest \file{source.sha256}:
+\begin{center}\small
+{\ttfamily 601e860fb30aa34a1190f502369a799f55667e1fe05f4301d6951d16c10c317d}
+\end{center}
+The manifest lists 1,639 regular files, all rechecked against their listed
+hashes. It does not include runtime caches or symlink destinations.
+The Mathlib and toolchain pins identify separate dependencies. If distributing
+a reproduction package, include the manifest, exact script/data versions and
+the dependency pins alongside the two PDFs.
+
+\end{document}

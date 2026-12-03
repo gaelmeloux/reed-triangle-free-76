@@ -1,0 +1,148 @@
+{
+  "degree": 76,
+  "low": [
+    {
+      "m": 1,
+      "degree": 76,
+      "intervals": 78,
+      "max_depth": 11
+    },
+    {
+      "m": 2,
+      "degree": 76,
+      "intervals": 37,
+      "max_depth": 8
+    }
+  ],
+  "middle": [
+    {
+      "m": 10,
+      "cells": {
+        "direct": 1134,
+        "geometric": 3,
+        "marked": 1
+      },
+      "depth": 6
+    },
+    {
+      "m": 11,
+      "cells": {
+        "direct": 1271,
+        "unit": 44,
+        "marked": 14,
+        "geometric": 43
+      },
+      "depth": 7
+    },
+    {
+      "m": 12,
+      "cells": {
+        "direct": 1165,
+        "unit": 108,
+        "geometric": 381,
+        "marked": 87
+      },
+      "depth": 10
+    },
+    {
+      "m": 13,
+      "cells": {
+        "direct": 791,
+        "unit": 169,
+        "marked": 199,
+        "geometric": 672
+      },
+      "depth": 10
+    },
+    {
+      "m": 14,
+      "cells": {
+        "direct": 747,
+        "unit": 238,
+        "geometric": 590,
+        "marked": 237
+      },
+      "depth": 11
+    },
+    {
+      "m": 15,
+      "cells": {
+        "direct": 674,
+        "unit": 320,
+        "geometric": 538,
+        "marked": 229
+      },
+      "depth": 10
+    },
+    {
+      "m": 16,
+      "cells": {
+        "direct": 598,
+        "unit": 398,
+        "geometric": 454,
+        "marked": 274
+      },
+      "depth": 12
+    },
+    {
+      "m": 17,
+      "cells": {
+        "direct": 518,
+        "unit": 506,
+        "geometric": 314,
+        "marked": 265
+      },
+      "depth": 13
+    },
+    {
+      "m": 18,
+      "cells": {
+        "direct": 464,
+        "unit": 605,
+        "geometric": 143,
+        "marked": 233
+      },
+      "depth": 11
+    },
+    {
+      "m": 19,
+      "cells": {
+        "direct": 367,
+        "unit": 742,
+        "geometric": 56,
+        "marked": 188
+      },
+      "depth": 9
+    },
+    {
+      "m": 20,
+      "cells": {
+        "direct": 300,
+        "unit": 847,
+        "marked": 155,
+        "geometric": 21
+      },
+      "depth": 7
+    },
+    {
+      "m": 21,
+      "cells": {
+        "direct": 237,
+        "unit": 943,
+        "marked": 116,
+        "geometric": 11
+      },
+      "depth": 6
+    },
+    {
+      "m": 22,
+      "cells": {
+        "direct": 181,
+        "unit": 1037,
+        "marked": 72,
+        "geometric": 6
+      },
+      "depth": 6
+    }
+  ]
+}

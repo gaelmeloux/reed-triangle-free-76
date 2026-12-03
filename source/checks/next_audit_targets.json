@@ -1,0 +1,62 @@
+{
+  "AlternativeCount": [
+    "TriangleFreeTransition.Orientation.gramTable",
+    "TriangleFreeTransition.Orientation.foldedPSD"
+  ],
+  "BoundaryTransport": [
+    "TriangleFreeTransition.BoundaryTransport.weight_pos",
+    "TriangleFreeTransition.BoundaryTransport.weight_cross",
+    "TriangleFreeTransition.BoundaryTransport.transport",
+    "TriangleFreeTransition.BoundaryTransport.sharpContraction"
+  ],
+  "CayleyBoundary": [
+    "TriangleFreeTransition.CayleyBoundary.cubeRainbow"
+  ],
+  "CriticalNext": [
+    "TriangleFreeTransition.LowCycle.independentDeletionCover",
+    "TriangleFreeTransition.LowCycle.lowCycleIndependentDeletion",
+    "TriangleFreeTransition.LowCycle.terminalFanCover"
+  ],
+  "PentagonNext": [
+    "TriangleFreeTransition.KempeDepth.switchOnLayer",
+    "TriangleFreeTransition.KempeDepth.switchesOnLayers"
+  ],
+  "PositiveMarkInduction": [
+    "TriangleFreeTransition.PositiveMark.distributionCriterion",
+    "TriangleFreeTransition.PositiveMark.retainMark",
+    "TriangleFreeTransition.PositiveMark.productBudget"
+  ],
+  "PositiveMarkStar": [
+    "TriangleFreeTransition.PositiveMark.averageWeightUpper",
+    "TriangleFreeTransition.PositiveMark.sumBudget",
+    "TriangleFreeTransition.PositiveMark.colourableOfLaws"
+  ],
+  "SeparatorLikelihood": [
+    "TriangleFreeTransition.SeparatorLikelihood.relativeMeans",
+    "TriangleFreeTransition.SeparatorLikelihood.twoStateJoint"
+  ],
+  "SwitchDimension": [
+    "TriangleFreeTransition.SwitchDimension.criticalProfile",
+    "TriangleFreeTransition.SwitchDimension.defectBounds"
+  ],
+  "ConvexCouponProduct": [
+    "TriangleFreeTransition.ConvexCoupon.expGap",
+    "TriangleFreeTransition.ConvexCoupon.productGap"
+  ],
+  "CouponRow": [
+    "TriangleFreeTransition.CouponRow.backwardChord",
+    "TriangleFreeTransition.CouponRow.rowLower",
+    "TriangleFreeTransition.CouponRow.oneHitExact"
+  ],
+  "DeltaDistributionBudget": [
+    "TriangleFreeTransition.DeltaCount.rateTime",
+    "TriangleFreeTransition.DeltaCount.growthBudget",
+    "TriangleFreeTransition.DeltaCount.fullBudget",
+    "TriangleFreeTransition.DeltaCount.momentBudget"
+  ],
+  "CayleyNext": [
+    "TriangleFreeTransition.CayleyNext.chvatalHom",
+    "TriangleFreeTransition.CayleyNext.targetFour",
+    "TriangleFreeTransition.CayleyNext.targetTriangleFree"
+  ]
+}

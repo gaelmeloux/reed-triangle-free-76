@@ -1,0 +1,482 @@
+{
+  "through_75": {
+    "degree": 75,
+    "constant": "29/400",
+    "first": "57/10000",
+    "zero_singletons": true,
+    "graph_price": "21549314087/137842000000",
+    "graph_price_decimal": 0.1563334403665066,
+    "table": [
+      {
+        "method": "original",
+        "m": 0,
+        "degree": 75,
+        "planes": 6,
+        "leaves": {
+          "original": 90,
+          "empty": 6
+        },
+        "depth": 12
+      },
+      {
+        "method": "original",
+        "m": 1,
+        "degree": 75,
+        "planes": 6,
+        "leaves": {
+          "original": 28,
+          "empty": 3
+        },
+        "depth": 7
+      },
+      {
+        "method": "original",
+        "m": 2,
+        "degree": 75,
+        "planes": 6,
+        "leaves": {
+          "original": 21,
+          "empty": 2
+        },
+        "depth": 7
+      },
+      {
+        "m": 3,
+        "method": "previous price"
+      },
+      {
+        "m": 4,
+        "method": "previous price"
+      },
+      {
+        "m": 5,
+        "method": "previous price"
+      },
+      {
+        "m": 6,
+        "method": "previous price"
+      },
+      {
+        "m": 7,
+        "method": "previous price"
+      },
+      {
+        "m": 8,
+        "method": "previous price"
+      },
+      {
+        "m": 9,
+        "method": "previous price"
+      },
+      {
+        "m": 10,
+        "method": "previous price"
+      },
+      {
+        "method": "original",
+        "m": 11,
+        "degree": 75,
+        "planes": 6,
+        "leaves": {
+          "original": 33,
+          "empty": 1
+        },
+        "depth": 6
+      },
+      {
+        "method": "original",
+        "m": 12,
+        "degree": 75,
+        "planes": 6,
+        "leaves": {
+          "original": 42,
+          "empty": 1
+        },
+        "depth": 7
+      },
+      {
+        "method": "original",
+        "m": 13,
+        "degree": 75,
+        "planes": 6,
+        "leaves": {
+          "unit": 2,
+          "original": 75,
+          "empty": 2
+        },
+        "depth": 8
+      },
+      {
+        "method": "original",
+        "m": 14,
+        "degree": 75,
+        "planes": 6,
+        "leaves": {
+          "unit": 2,
+          "original": 295,
+          "empty": 2
+        },
+        "depth": 11
+      },
+      {
+        "method": "marked",
+        "m": 15,
+        "degree": 75,
+        "n_values": 15,
+        "binary_counts": 61,
+        "leaves": {
+          "binary": 462,
+          "original": 706,
+          "unit": 300
+        },
+        "depth": 6
+      },
+      {
+        "method": "marked",
+        "m": 16,
+        "degree": 75,
+        "n_values": 16,
+        "binary_counts": 60,
+        "leaves": {
+          "binary": 341,
+          "unit": 388,
+          "original": 611
+        },
+        "depth": 5
+      },
+      {
+        "method": "marked",
+        "m": 17,
+        "degree": 75,
+        "n_values": 17,
+        "binary_counts": 59,
+        "leaves": {
+          "binary": 306,
+          "unit": 468,
+          "original": 520
+        },
+        "depth": 5
+      },
+      {
+        "method": "marked",
+        "m": 18,
+        "degree": 75,
+        "n_values": 18,
+        "binary_counts": 58,
+        "leaves": {
+          "binary": 227,
+          "unit": 582,
+          "original": 451
+        },
+        "depth": 5
+      },
+      {
+        "method": "marked",
+        "m": 19,
+        "degree": 75,
+        "n_values": 19,
+        "binary_counts": 57,
+        "leaves": {
+          "unit": 683,
+          "binary": 185,
+          "original": 381
+        },
+        "depth": 4
+      },
+      {
+        "method": "marked",
+        "m": 20,
+        "degree": 75,
+        "n_values": 20,
+        "binary_counts": 56,
+        "leaves": {
+          "binary": 149,
+          "original": 306,
+          "unit": 786
+        },
+        "depth": 4
+      },
+      {
+        "method": "marked",
+        "m": 21,
+        "degree": 75,
+        "n_values": 21,
+        "binary_counts": 55,
+        "leaves": {
+          "unit": 900,
+          "binary": 101,
+          "original": 241
+        },
+        "depth": 3
+      },
+      {
+        "method": "marked",
+        "m": 22,
+        "degree": 75,
+        "n_values": 22,
+        "binary_counts": 54,
+        "leaves": {
+          "unit": 991,
+          "binary": 72,
+          "original": 183
+        },
+        "depth": 3
+      },
+      {
+        "m": 23,
+        "method": "previous price"
+      },
+      {
+        "m": 24,
+        "method": "previous price"
+      },
+      {
+        "m": 25,
+        "method": "previous price"
+      },
+      {
+        "m": 26,
+        "method": "previous price"
+      }
+    ]
+  },
+  "through_76_positive_singleton": {
+    "degree": 76,
+    "constant": "129/2000",
+    "first": "757/100000",
+    "zero_singletons": false,
+    "graph_price": "134264411899/861512500000",
+    "graph_price_decimal": 0.15584731724612239,
+    "table": [
+      {
+        "method": "original",
+        "m": 1,
+        "degree": 76,
+        "planes": 6,
+        "leaves": {
+          "original": 83,
+          "empty": 5
+        },
+        "depth": 11
+      },
+      {
+        "method": "original",
+        "m": 2,
+        "degree": 76,
+        "planes": 6,
+        "leaves": {
+          "original": 38,
+          "empty": 3
+        },
+        "depth": 8
+      },
+      {
+        "m": 3,
+        "method": "previous price"
+      },
+      {
+        "m": 4,
+        "method": "previous price"
+      },
+      {
+        "m": 5,
+        "method": "previous price"
+      },
+      {
+        "m": 6,
+        "method": "previous price"
+      },
+      {
+        "m": 7,
+        "method": "previous price"
+      },
+      {
+        "m": 8,
+        "method": "previous price"
+      },
+      {
+        "m": 9,
+        "method": "previous price"
+      },
+      {
+        "method": "original",
+        "m": 10,
+        "degree": 76,
+        "planes": 6,
+        "leaves": {
+          "original": 34,
+          "empty": 1
+        },
+        "depth": 6
+      },
+      {
+        "method": "original",
+        "m": 11,
+        "degree": 76,
+        "planes": 6,
+        "leaves": {
+          "original": 39,
+          "empty": 1
+        },
+        "depth": 7
+      },
+      {
+        "method": "original",
+        "m": 12,
+        "degree": 76,
+        "planes": 6,
+        "leaves": {
+          "unit": 2,
+          "original": 60,
+          "empty": 2
+        },
+        "depth": 8
+      },
+      {
+        "method": "original",
+        "m": 13,
+        "degree": 76,
+        "planes": 6,
+        "leaves": {
+          "unit": 2,
+          "original": 128,
+          "empty": 2
+        },
+        "depth": 10
+      },
+      {
+        "method": "marked",
+        "m": 14,
+        "degree": 76,
+        "n_values": 14,
+        "binary_counts": 63,
+        "leaves": {
+          "binary": 711,
+          "original": 720,
+          "unit": 266
+        },
+        "depth": 8
+      },
+      {
+        "method": "marked",
+        "m": 15,
+        "degree": 76,
+        "n_values": 15,
+        "binary_counts": 62,
+        "leaves": {
+          "binary": 384,
+          "original": 657,
+          "unit": 346
+        },
+        "depth": 5
+      },
+      {
+        "method": "marked",
+        "m": 16,
+        "degree": 76,
+        "n_values": 16,
+        "binary_counts": 61,
+        "leaves": {
+          "binary": 322,
+          "unit": 438,
+          "original": 556
+        },
+        "depth": 5
+      },
+      {
+        "method": "marked",
+        "m": 17,
+        "degree": 76,
+        "n_values": 17,
+        "binary_counts": 60,
+        "leaves": {
+          "binary": 260,
+          "unit": 527,
+          "original": 480
+        },
+        "depth": 5
+      },
+      {
+        "method": "marked",
+        "m": 18,
+        "degree": 76,
+        "n_values": 18,
+        "binary_counts": 59,
+        "leaves": {
+          "binary": 202,
+          "unit": 628,
+          "original": 420
+        },
+        "depth": 4
+      },
+      {
+        "method": "marked",
+        "m": 19,
+        "degree": 76,
+        "n_values": 19,
+        "binary_counts": 58,
+        "leaves": {
+          "binary": 169,
+          "original": 333,
+          "unit": 740
+        },
+        "depth": 4
+      },
+      {
+        "method": "marked",
+        "m": 20,
+        "degree": 76,
+        "n_values": 20,
+        "binary_counts": 57,
+        "leaves": {
+          "binary": 122,
+          "original": 263,
+          "unit": 854
+        },
+        "depth": 3
+      },
+      {
+        "method": "marked",
+        "m": 21,
+        "degree": 76,
+        "n_values": 21,
+        "binary_counts": 56,
+        "leaves": {
+          "unit": 955,
+          "binary": 86,
+          "original": 206
+        },
+        "depth": 3
+      },
+      {
+        "method": "marked",
+        "m": 22,
+        "degree": 76,
+        "n_values": 22,
+        "binary_counts": 55,
+        "leaves": {
+          "unit": 1049,
+          "binary": 58,
+          "original": 145
+        },
+        "depth": 3
+      },
+      {
+        "m": 23,
+        "method": "previous price"
+      },
+      {
+        "m": 24,
+        "method": "previous price"
+      },
+      {
+        "m": 25,
+        "method": "previous price"
+      },
+      {
+        "m": 26,
+        "method": "previous price"
+      }
+    ]
+  }
+}

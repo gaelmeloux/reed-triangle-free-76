@@ -1,0 +1,402 @@
+{
+  "profiles": [
+    {
+      "bound": 0.11648921818112802,
+      "price": 0.12205723410771556
+    },
+    {
+      "bound": 0.12338105909163913,
+      "price": 0.1284255701626389
+    },
+    {
+      "bound": 0.2772697750561661,
+      "price": 0.2896537142857143
+    }
+  ],
+  "mixture_upper": 0.14756410873863302,
+  "common_price_cost": "21214983803/137842000000",
+  "independent_cover": {
+    "0": {
+      "leaves": {
+        "prefix": 57,
+        "infeasible": 7
+      },
+      "maximum_depth": 11
+    },
+    "1": {
+      "leaves": {
+        "prefix": 73,
+        "infeasible": 7
+      },
+      "maximum_depth": 11
+    },
+    "2": {
+      "leaves": {
+        "prefix": 51,
+        "infeasible": 5
+      },
+      "maximum_depth": 9
+    },
+    "3": {
+      "leaves": {
+        "prefix": 46,
+        "infeasible": 3
+      },
+      "maximum_depth": 8
+    },
+    "4": {
+      "leaves": {
+        "prefix": 46,
+        "infeasible": 3
+      },
+      "maximum_depth": 7
+    },
+    "5": {
+      "leaves": {
+        "prefix": 49,
+        "infeasible": 3
+      },
+      "maximum_depth": 7
+    },
+    "6": {
+      "leaves": {
+        "prefix": 52,
+        "infeasible": 3
+      },
+      "maximum_depth": 7
+    },
+    "7": {
+      "leaves": {
+        "prefix": 79,
+        "infeasible": 3
+      },
+      "maximum_depth": 8
+    },
+    "8": {
+      "leaves": {
+        "prefix": 134,
+        "infeasible": 3
+      },
+      "maximum_depth": 9
+    },
+    "26": {
+      "leaves": {
+        "unit": 4,
+        "prefix": 1
+      },
+      "maximum_depth": 4
+    }
+  },
+  "singleton_only_payment_from": 27,
+  "protected_label_slack": ".05 (0.12 for 9 through 25 singleton rows)",
+  "protected_label_cover": {
+    "0": {
+      "leaves": {
+        "prefix": 15
+      },
+      "maximum_depth": 7
+    },
+    "1": {
+      "leaves": {
+        "prefix": 9
+      },
+      "maximum_depth": 4
+    },
+    "2": {
+      "leaves": {
+        "prefix": 7
+      },
+      "maximum_depth": 3
+    },
+    "3": {
+      "leaves": {
+        "prefix": 6
+      },
+      "maximum_depth": 3
+    },
+    "4": {
+      "leaves": {
+        "prefix": 5
+      },
+      "maximum_depth": 3
+    },
+    "5": {
+      "leaves": {
+        "prefix": 5
+      },
+      "maximum_depth": 3
+    },
+    "6": {
+      "leaves": {
+        "prefix": 5
+      },
+      "maximum_depth": 3
+    },
+    "7": {
+      "leaves": {
+        "prefix": 3
+      },
+      "maximum_depth": 2
+    },
+    "8": {
+      "leaves": {
+        "prefix": 3
+      },
+      "maximum_depth": 2
+    },
+    "9": {
+      "leaves": {
+        "prefix": 39
+      },
+      "maximum_depth": 12
+    },
+    "10": {
+      "leaves": {
+        "prefix": 11
+      },
+      "maximum_depth": 6
+    },
+    "11": {
+      "leaves": {
+        "prefix": 7
+      },
+      "maximum_depth": 4
+    },
+    "12": {
+      "leaves": {
+        "prefix": 6
+      },
+      "maximum_depth": 4
+    },
+    "13": {
+      "leaves": {
+        "prefix": 5
+      },
+      "maximum_depth": 4
+    },
+    "14": {
+      "leaves": {
+        "prefix": 5
+      },
+      "maximum_depth": 4
+    },
+    "15": {
+      "leaves": {
+        "prefix": 5
+      },
+      "maximum_depth": 4
+    },
+    "16": {
+      "leaves": {
+        "prefix": 5
+      },
+      "maximum_depth": 4
+    },
+    "17": {
+      "leaves": {
+        "prefix": 5
+      },
+      "maximum_depth": 4
+    },
+    "18": {
+      "leaves": {
+        "prefix": 5
+      },
+      "maximum_depth": 4
+    },
+    "19": {
+      "leaves": {
+        "prefix": 5
+      },
+      "maximum_depth": 4
+    },
+    "20": {
+      "leaves": {
+        "prefix": 5
+      },
+      "maximum_depth": 4
+    },
+    "21": {
+      "leaves": {
+        "prefix": 5
+      },
+      "maximum_depth": 4
+    },
+    "22": {
+      "leaves": {
+        "unit": 1,
+        "prefix": 4
+      },
+      "maximum_depth": 4
+    },
+    "23": {
+      "leaves": {
+        "unit": 1,
+        "prefix": 4
+      },
+      "maximum_depth": 4
+    },
+    "24": {
+      "leaves": {
+        "unit": 1,
+        "prefix": 3
+      },
+      "maximum_depth": 3
+    },
+    "25": {
+      "leaves": {
+        "unit": 1,
+        "prefix": 3
+      },
+      "maximum_depth": 3
+    },
+    "26": {
+      "leaves": {
+        "unit": 1,
+        "prefix": 1
+      },
+      "maximum_depth": 1
+    }
+  },
+  "partial_degree_cover": {
+    "9": {
+      "degree": 75,
+      "leaves": {
+        "prefix": 73,
+        "infeasible": 3
+      },
+      "maximum_depth": 8
+    },
+    "10": {
+      "degree": 75,
+      "leaves": {
+        "prefix": 167,
+        "infeasible": 3
+      },
+      "maximum_depth": 10
+    },
+    "11": {
+      "degree": 74,
+      "leaves": {
+        "prefix": 91,
+        "infeasible": 2
+      },
+      "maximum_depth": 8
+    },
+    "12": {
+      "degree": 73,
+      "leaves": {
+        "prefix": 66,
+        "infeasible": 1
+      },
+      "maximum_depth": 8
+    },
+    "13": {
+      "degree": 73,
+      "leaves": {
+        "prefix": 226,
+        "infeasible": 2
+      },
+      "maximum_depth": 12
+    },
+    "14": {
+      "degree": 72,
+      "leaves": {
+        "prefix": 118,
+        "infeasible": 2
+      },
+      "maximum_depth": 9
+    },
+    "15": {
+      "degree": 71,
+      "leaves": {
+        "unit": 2,
+        "prefix": 83,
+        "infeasible": 1
+      },
+      "maximum_depth": 9
+    },
+    "16": {
+      "degree": 70,
+      "leaves": {
+        "unit": 2,
+        "prefix": 65,
+        "infeasible": 1
+      },
+      "maximum_depth": 8
+    },
+    "17": {
+      "degree": 69,
+      "leaves": {
+        "unit": 1,
+        "prefix": 51,
+        "infeasible": 1
+      },
+      "maximum_depth": 8
+    },
+    "18": {
+      "degree": 68,
+      "leaves": {
+        "unit": 2,
+        "prefix": 44
+      },
+      "maximum_depth": 7
+    },
+    "19": {
+      "degree": 67,
+      "leaves": {
+        "unit": 3,
+        "prefix": 38
+      },
+      "maximum_depth": 7
+    },
+    "20": {
+      "degree": 66,
+      "leaves": {
+        "unit": 5,
+        "prefix": 30
+      },
+      "maximum_depth": 7
+    },
+    "21": {
+      "degree": 65,
+      "leaves": {
+        "unit": 4,
+        "prefix": 26
+      },
+      "maximum_depth": 7
+    },
+    "22": {
+      "degree": 64,
+      "leaves": {
+        "unit": 3,
+        "prefix": 22
+      },
+      "maximum_depth": 7
+    },
+    "23": {
+      "degree": 63,
+      "leaves": {
+        "unit": 3,
+        "prefix": 17
+      },
+      "maximum_depth": 6
+    },
+    "24": {
+      "degree": 62,
+      "leaves": {
+        "unit": 5,
+        "prefix": 11
+      },
+      "maximum_depth": 6
+    },
+    "25": {
+      "degree": 61,
+      "leaves": {
+        "unit": 4,
+        "prefix": 5
+      },
+      "maximum_depth": 6
+    }
+  }
+}

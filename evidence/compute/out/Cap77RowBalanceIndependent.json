@@ -1,0 +1,14 @@
+{
+  "profiles": {
+    "geometric": 2964,
+    "disjoint": 12,
+    "second": 26,
+    "incidence": 1
+  },
+  "four_label_tests": {
+    "systems": 680,
+    "multiple_disjoint_rows": 283,
+    "unequal_retained_marginals": 281,
+    "overlap_control_excess": "1/16"
+  }
+}

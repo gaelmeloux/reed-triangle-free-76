@@ -1,0 +1,105 @@
+{
+  "fresh_named_endpoints": {
+    "Cap76Even": {
+      "mode": "fresh",
+      "object_sha256": "51611bef6e84ad89fe090384f7f1682854063e0d2a5dc5bbb1ab55400a55c1e4",
+      "source_sha256": "4bbf2dd832a3da0c3865affda3498b730a9592d046068b23d79ac0c82f12350c"
+    },
+    "Cap77PositiveResidual22": {
+      "mode": "fresh",
+      "object_sha256": "e8d52111f70b40e1ecbb867acef3013718d3c2cb51fbe5c31bf894342dacf3ec",
+      "source_sha256": "4f59862cf75fda05ad88a5eed1abe3333cf0d8d03839371a1e126750385a9657"
+    },
+    "Cap79": {
+      "mode": "fresh",
+      "object_sha256": "4ae5c29c5c747a7f6abb518044e2e91a17623221ba5c1ed567a3f8fd88a630a5",
+      "source_sha256": "7cbaf0593a50ca29c4a819f0f884d56588c8c424751fede0eed3813043e3f8ba"
+    },
+    "Cap81Triples": {
+      "mode": "fresh",
+      "object_sha256": "1a1ebd7e8a28a8a133feba31f6c1fc61889da5857faaed677033408304ff208c",
+      "source_sha256": "7a138ed6af9efad32955b6f6336f656408301a3e9c19b9289d0263ea1fed48ae"
+    },
+    "Cap83DualApplication": {
+      "mode": "fresh",
+      "object_sha256": "def11090f38505f17745f33dfb77e7281e5e84aca23d2d0c8ea9b2f74ccfbe39",
+      "source_sha256": "b7af2896525bfe34c91ab7831bd1bf9df608446c6d610040e95a0e19a19a27ad"
+    }
+  },
+  "staged_module_modes": {
+    "receipt-hash-match": 57,
+    "fresh": 5,
+    "adjacent-source-match": 26,
+    "retained-unpinned-object": 7
+  },
+  "staged_assembly": {
+    "status": "passed"
+  },
+  "staged_module_checker": {
+    "status": "passed"
+  },
+  "staged_applications": {
+    "Application": {
+      "status": "passed"
+    },
+    "Negative": {
+      "status": "rejected"
+    },
+    "OmitResiduals": {
+      "status": "rejected"
+    }
+  },
+  "retained_checkers": {
+    "nanoda_bin": {
+      "status": "passed",
+      "nanoda_declarations": 34566
+    },
+    "leanchecker-paranoid": {
+      "status": "passed"
+    },
+    "lean4lean": {
+      "status": "stopped voluntarily, status 130"
+    },
+    "con-leche": {
+      "status": "not-started"
+    },
+    "con-ron": {
+      "status": "passed"
+    },
+    "leanchecker": {
+      "status": "not-started"
+    }
+  },
+  "staged_checkers": {
+    "nanoda_bin": {
+      "status": "stopped voluntarily, status 130"
+    },
+    "leanchecker-paranoid": {
+      "status": "not-started"
+    },
+    "lean4lean": {
+      "status": "not-started"
+    },
+    "con-leche": {
+      "status": "not-started"
+    },
+    "con-ron": {
+      "status": "parallel replay stopped voluntarily, status 130"
+    },
+    "leanchecker": {
+      "status": "not-started"
+    }
+  },
+  "full_source_modules_built_and_checked": 33,
+  "both_proof_exports": {
+    "retained": {
+      "sha256": "c715703d0f9724a607db1e05cf27b68f56a7ecfe9d59b7a0afaef84134026654",
+      "bytes": 222810881
+    },
+    "staged": {
+      "sha256": "84115c28f7c85a785275e73d37eb3edece89d50b20e3231d67291b2fb689696b",
+      "bytes": 277058992
+    }
+  },
+  "full_source_rebuild_outcome": "stopped voluntarily, status 130"
+}

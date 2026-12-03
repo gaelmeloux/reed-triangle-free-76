@@ -1,0 +1,17 @@
+{
+  "cap": 83,
+  "palette": 43,
+  "subfull_degree": 82,
+  "fixed_moment_time": "2.42736",
+  "fixed_rate": ".06231124",
+  "minimum_exponential_rate_in_conditional_bound": ".70592",
+  "binomial_dimensions_checked": [
+    43,
+    44
+  ],
+  "directed_rounding_denominator": 1000000,
+  "method": "13-term positive exponential series on a dyadic activity cover",
+  "leaves": 46,
+  "maximum_depth": 9,
+  "all_growth_times": true
+}

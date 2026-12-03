@@ -1,0 +1,3 @@
+# Upstream notices
+
+The proof-term exports published with this repository encode transitive declarations from the Lean toolchain and Mathlib dependency graph. These files retain upstream license information from the exact audit installations. See [the Mathlib dependency pins](../source/mathlib-dependances.json), [the Mathlib revision](../source/mathlib.commit), and upstream repositories for corresponding original sources, contributors and notices. No nauty code is bundled; the numerical source includes only a project-side adapter and refers to the upstream distribution separately. These notices do not apply a new license to the manuscript or project sources.

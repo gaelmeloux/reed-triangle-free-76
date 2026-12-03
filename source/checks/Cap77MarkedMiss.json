@@ -1,0 +1,75 @@
+{
+  "finite": {
+    "systems": 1179,
+    "assignments": 7994
+  },
+  "interval_scale": 1000000000,
+  "profiles": [
+    {
+      "singletons": 17,
+      "identical_rows": 59,
+      "identical_row_size": 23,
+      "true_mark": [
+        382613277,
+        382613278
+      ],
+      "earlier_prefix": [
+        695362046,
+        695362047
+      ],
+      "earlier_four_deferred": [
+        615882520,
+        615882521
+      ],
+      "marked_conditional": [
+        436544125,
+        436544126
+      ],
+      "marked_four_deferred": [
+        433074012,
+        433074013
+      ],
+      "marked_all_deferred": [
+        382613277,
+        382613278
+      ],
+      "inherited_payment": [
+        600227843,
+        600227844
+      ]
+    },
+    {
+      "singletons": 0,
+      "identical_rows": 76,
+      "identical_row_size": 40,
+      "true_mark": [
+        21151109,
+        21151110
+      ],
+      "earlier_prefix": [
+        35532740,
+        35532741
+      ],
+      "earlier_four_deferred": [
+        33892037,
+        33892038
+      ],
+      "marked_conditional": [
+        40805621,
+        40805622
+      ],
+      "marked_four_deferred": [
+        39639609,
+        39639610
+      ],
+      "marked_all_deferred": [
+        21151109,
+        21151110
+      ],
+      "inherited_payment": [
+        70900000,
+        70900001
+      ]
+    }
+  ]
+}

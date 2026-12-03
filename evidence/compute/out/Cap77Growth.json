@@ -1,0 +1,38 @@
+{
+  "colours": 40,
+  "degree": 76,
+  "activity": "41/10",
+  "growth_lower": 4.013762916706898,
+  "mark_limit": "91/500",
+  "true_witness_mean": "292639522034356743973/72900000000000000000",
+  "true_witness_decimal": 4.01425956151381,
+  "largest_normalized_unmarked": 0.9999998914298246,
+  "unmarked_order": 1,
+  "largest_normalized_marked": 0.1819999896722885,
+  "marked_order": 1,
+  "verified_orders": 76,
+  "component_means": [
+    "3200/729",
+    "3125/729",
+    "37748736/9765625",
+    "1953125/497664"
+  ],
+  "sufficient_mark_limit": ".15635",
+  "growth_at_sufficient_limit": 4.100007206878959,
+  "full_degree_growth_at_sufficient_limit": 3.96986289206856,
+  "smaller_budget_obstruction": {
+    "mark_limit": "3133/20000",
+    "true_witness_mean": "382574707531/93312000000",
+    "true_witness_decimal": 4.099951855399091,
+    "largest_normalized_unmarked": 0.9999999061754385,
+    "unmarked_order": 1,
+    "largest_normalized_marked": 0.1566498925569629,
+    "marked_order": 1,
+    "verified_orders": 76,
+    "component_means": [
+      "3125/729",
+      "320/81",
+      "1953125/497664"
+    ]
+  }
+}

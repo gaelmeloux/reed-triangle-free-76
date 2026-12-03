@@ -1,0 +1,152 @@
+{
+  "original": [
+    {
+      "m": 9,
+      "degree": 76,
+      "planes": 6,
+      "leaves": {
+        "original": 272,
+        "empty": 4
+      },
+      "depth": 11
+    },
+    {
+      "m": 12,
+      "degree": 74,
+      "planes": 6,
+      "leaves": {
+        "original": 253,
+        "empty": 3
+      },
+      "depth": 11
+    },
+    {
+      "m": 16,
+      "degree": 71,
+      "planes": 6,
+      "leaves": {
+        "unit": 2,
+        "original": 908,
+        "empty": 2
+      },
+      "depth": 18
+    }
+  ],
+  "conditional": [
+    {
+      "m": 17,
+      "degree": 71,
+      "n_values": 17,
+      "binary_counts": 55,
+      "leaves": {
+        "binary": 448,
+        "unit": 307,
+        "original": 697
+      },
+      "depth": 6
+    },
+    {
+      "m": 18,
+      "degree": 71,
+      "n_values": 18,
+      "binary_counts": 54,
+      "leaves": {
+        "binary": 385,
+        "original": 613,
+        "unit": 382
+      },
+      "depth": 6
+    },
+    {
+      "m": 19,
+      "degree": 71,
+      "n_values": 19,
+      "binary_counts": 53,
+      "leaves": {
+        "binary": 327,
+        "original": 528,
+        "unit": 465
+      },
+      "depth": 6
+    },
+    {
+      "m": 20,
+      "degree": 71,
+      "n_values": 20,
+      "binary_counts": 52,
+      "leaves": {
+        "binary": 243,
+        "original": 463,
+        "unit": 568
+      },
+      "depth": 6
+    },
+    {
+      "m": 21,
+      "degree": 72,
+      "n_values": 21,
+      "binary_counts": 52,
+      "leaves": {
+        "unit": 694,
+        "binary": 251,
+        "original": 375
+      },
+      "depth": 8
+    },
+    {
+      "m": 22,
+      "degree": 73,
+      "n_values": 22,
+      "binary_counts": 52,
+      "leaves": {
+        "binary": 189,
+        "original": 299,
+        "unit": 833
+      },
+      "depth": 8
+    },
+    {
+      "m": 23,
+      "degree": 76,
+      "n_values": 23,
+      "binary_counts": 54,
+      "leaves": {
+        "unit": 1031,
+        "binary": 176,
+        "original": 214
+      },
+      "depth": 10
+    },
+    {
+      "m": 24,
+      "degree": 76,
+      "n_values": 24,
+      "binary_counts": 53,
+      "leaves": {
+        "unit": 1103,
+        "binary": 99,
+        "original": 168
+      },
+      "depth": 4
+    },
+    {
+      "m": 25,
+      "degree": 76,
+      "n_values": 25,
+      "binary_counts": 52,
+      "leaves": {
+        "unit": 1197,
+        "binary": 51,
+        "original": 105
+      },
+      "depth": 3
+    }
+  ],
+  "binary_one_row": {
+    "incidences": 2,
+    "miss_masses": [
+      "1/2",
+      "1/2"
+    ]
+  }
+}

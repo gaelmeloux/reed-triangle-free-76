@@ -1,0 +1,16 @@
+{
+  "positive_size_profile_cases": 24,
+  "coupled_degree_range": [
+    0,
+    78
+  ],
+  "singleton_cutoff": 24,
+  "rational_leaves": {
+    "prefix": 697,
+    "empty": 11,
+    "four_rows": 182,
+    "unit": 27
+  },
+  "total_leaves": 917,
+  "maximum_depth": 19
+}

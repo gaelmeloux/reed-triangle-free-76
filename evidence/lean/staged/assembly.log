@@ -1,0 +1,49 @@
+TriangleFreeTransition.Cap76Even.cap76.{u_1} {V : Type u_1} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (tri : G.CliqueFree 3) (cap : ∀ (j : V), G.degree j ≤ 76) : G.Colorable 40
+'TriangleFreeTransition.Cap76Even.cap76' depends on axioms: [propext, Classical.choice, Quot.sound]
+TriangleFreeTransition.Cap77PositiveResidual22.cap77OfResidual.{u_1} {V : Type u_1} [Fintype V] [DecidableEq V]
+  (G : SimpleGraph V) [DecidableRel G.Adj] (tri : G.CliqueFree 3) (cap : ∀ (v : V), G.degree v ≤ 77)
+  (low :
+    ∀ (U : Finset V),
+      65 ≤ U.card →
+        U.card ≤ 75 →
+          ∀ (L : V → Finset (Fin 40)),
+            (∀ i ∈ U, 0 < (L i).card) →
+              (TriangleFreeTransition.Cap77SingletonLarge.singletonRows U L).card = 1 ∨
+                  (TriangleFreeTransition.Cap77SingletonLarge.singletonRows U L).card = 23 ∨
+                    66 ≤ U.card ∧
+                      12 ≤ (TriangleFreeTransition.Cap77SingletonLarge.singletonRows U L).card ∧
+                        (TriangleFreeTransition.Cap77SingletonLarge.singletonRows U L).card ≤ 22 →
+                TriangleFreeTransition.Cap77RebalancedGraph.Pays U L
+                  (TriangleFreeTransition.Cap77NarrowBudget.price U (fun i => (L i).card) 725e-4 57e-4))
+  (top :
+    ∀ (U : Finset V),
+      U.card = 76 →
+        ∀ (L : V → Finset (Fin 40)),
+          (∀ i ∈ U, 0 < (L i).card) →
+            12 ≤ (TriangleFreeTransition.Cap77SingletonLarge.singletonRows U L).card →
+              (TriangleFreeTransition.Cap77SingletonLarge.singletonRows U L).card ≤ 22 →
+                TriangleFreeTransition.Cap77RebalancedGraph.Pays U L
+                  (TriangleFreeTransition.Cap77RebalancedGraph.price76 U fun i => (L i).card)) :
+  G.Colorable 40
+'TriangleFreeTransition.Cap77PositiveResidual22.cap77OfResidual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TriangleFreeTransition.Cap79.cap79.{u_1} {V : Type u_1} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (tri : G.CliqueFree 3) (cap : ∀ (j : V), G.degree j ≤ 79) : G.Colorable 41
+'TriangleFreeTransition.Cap79.cap79' depends on axioms: [propext, Classical.choice, Quot.sound]
+TriangleFreeTransition.Cap81.cap81.{u_1} {V : Type u_1} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (tri : G.CliqueFree 3) (cap : ∀ (j : V), G.degree j ≤ 81) : G.Colorable 42
+'TriangleFreeTransition.Cap81.cap81' depends on axioms: [propext, Classical.choice, Quot.sound]
+TriangleFreeTransition.Cap83.reedAtCap.{u_1} {V : Type u_1} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj] (D : ℕ)
+  (large : 82 ≤ D) (tri : G.CliqueFree 3) (cap : ∀ (v : V), G.degree v ≤ D) : G.Colorable (D / 2 + 2)
+'TriangleFreeTransition.Cap83.reedAtCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+TriangleFreeTransition.Audit.reedFrom78.{u} {V : Type u} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (tri : G.CliqueFree 3) (hd : 78 ≤ G.maxDegree) : G.chromaticNumber ≤ ↑(G.maxDegree / 2 + 2)
+'TriangleFreeTransition.Audit.reedFrom78' depends on axioms: [propext, Classical.choice, Quot.sound]
+TriangleFreeTransition.Audit.reedFrom76_if_cap77.{u} {V : Type u} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj]
+  (tri : G.CliqueFree 3) (hd : 76 ≤ G.maxDegree) (cap77 : (∀ (v : V), G.degree v ≤ 77) → G.Colorable 40) :
+  G.chromaticNumber ≤ ↑(G.maxDegree / 2 + 2)
+'TriangleFreeTransition.Audit.reedFrom76_if_cap77' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[exit 0]

@@ -1,0 +1,21 @@
+{
+  "palette": 40,
+  "degree_cap": 76,
+  "activity": "83/20",
+  "mark_limit": "187/1000",
+  "ordered_pair_price": "41/40000",
+  "ordered_triple_price": "109/2000000",
+  "constant": "67/1000",
+  "cover": {
+    "ordinary": 1263,
+    "singletons": 180,
+    "outside": 204,
+    "unit": 37
+  },
+  "depth": 11,
+  "scalar_mark_upper": "1066604543/5717870000",
+  "scalar_mark_upper_decimal": 0.18653878856986955,
+  "growth_degree75_lower": 4.1507991131711615,
+  "growth_degree76_lower": 4.0175649995647,
+  "unchanged_degree77_subfull_upper": 4.0175649995647
+}

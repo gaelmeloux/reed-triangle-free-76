@@ -1,0 +1,17 @@
+{
+  "export_file_path": "/absolute/path/to/cap77-retained.jsonl",
+  "use_stdin": false,
+  "num_threads": 2,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "stack_size_bytes": 1073741824,
+  "pp_declars": [],
+  "pp_to_stdout": true,
+  "print_success_message": true
+}

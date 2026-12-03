@@ -1,0 +1,25 @@
+{
+  "next_odd_cap": 85,
+  "subfull_growth_upper": 4.547588691151909,
+  "k_interval": [
+    "6052531/100000000",
+    "3026267/50000000"
+  ],
+  "C_upper": "14321/6250",
+  "bases": {
+    "45": {
+      "cap": 87,
+      "growth_lower": 4.639076834742863,
+      "full_growth_lower": 4.508549241455369,
+      "mark_upper": 0.17228995312876483,
+      "rational_rate_mark_upper": 0.17229360373311198
+    },
+    "44": {
+      "cap": 84,
+      "growth_lower": 4.678116284439402,
+      "full_growth_lower": 4.547588691151909,
+      "mark_upper": 0.16427937892095681,
+      "rational_rate_mark_upper": 0.1642828378925504
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "algorithm": "ordinary spanning tree plus extra projected rows and disjoint union",
+  "finite_small_control": 1001,
+  "by_binary_count": {
+    "0": {
+      "count": 1,
+      "sha256": "621a46bf70009b3af97c3b8a6f31dc179d5c07e7d90f98443ef7d51f0f732614"
+    },
+    "1": {
+      "count": 3,
+      "sha256": "8c3291c3ff04d51a7fcbd871a010fe903a7d553af77097e8af8ef7c8ae4de785"
+    },
+    "2": {
+      "count": 10,
+      "sha256": "d94d90d4c2d70f5f57a096d41a0ee0fbd9691ae6f134035b6477bb7655a9b92b"
+    },
+    "3": {
+      "count": 32,
+      "sha256": "bf5e12fb37169ebb76b0ed6cc2f00b9f29408daa2f0dfd3a7bb47b409d34000e"
+    },
+    "4": {
+      "count": 106,
+      "sha256": "43f63c169e42a9c7130d8ad821584dbb5c3075bcb24dff741fe82b3239919a37"
+    },
+    "5": {
+      "count": 351,
+      "sha256": "510b59bdecd84b640d16e2ed55a8ddb00f38f8c30911ce1eb3a1c584cb16fe1d"
+    },
+    "6": {
+      "count": 1206,
+      "sha256": "0ee212f8e4254763810d840a3a9df2426cd0d3a1be84294235026d4d92addab1"
+    },
+    "7": {
+      "count": 4231,
+      "sha256": "222c9898e211c52aab1d3bdfdcd40b295b3e533679fb470c1af3f3cbb5d70a2b"
+    },
+    "8": {
+      "count": 15336,
+      "sha256": "8ef4455cfd4d262a32620c3a57034c35737a3bdfb79a9fdf0200c9e1ec99d57e"
+    },
+    "9": {
+      "count": 57231,
+      "sha256": "6703af43bf8b825e74b457ad4c752e8a2627932273d39585eb71b47b30df8f7f"
+    }
+  }
+}

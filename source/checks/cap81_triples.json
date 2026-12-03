@@ -1,0 +1,35 @@
+{
+  "palette": 42,
+  "maximum_degree": 81,
+  "growth_activity": "43/10",
+  "mark_bound": "869/5000",
+  "intercept": "49/800",
+  "pair_coefficient": "9/10000",
+  "triple_coefficient": "27/500000",
+  "tangent_exp_upper": [
+    "90617/10000",
+    "13779/1250",
+    "67319/5000",
+    "164447/10000",
+    "25107/1250",
+    "122663/5000"
+  ],
+  "boxes": {
+    "binomial": 748,
+    "outside_profile": 58,
+    "mark_at_most_one": 16
+  },
+  "depth": 22,
+  "subfull_growth_lower": 4.300435390605047,
+  "full_growth_lower": 4.168559264045878,
+  "moment_exact": "6873600931/39753500000",
+  "moment_upper": 0.1729055537499843,
+  "remove_cubic_control": {
+    "singletons": 22,
+    "full_lists": 58,
+    "mark_floor": 1.0,
+    "smaller_payment": 0.5043928571428572,
+    "actual_mark_distinct_singletons": 0.04045589810348225
+  },
+  "unchanged_growth_at_q41_d78_upper": 4.210603702881991
+}

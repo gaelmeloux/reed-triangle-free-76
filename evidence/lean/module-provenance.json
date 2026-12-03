@@ -1,0 +1,477 @@
+{
+  "UpperBinomialBase": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "b34bd57dd720ea222d7ad972d127f31686582d1829cf3d3bdcadd76c91c5d968",
+    "source_sha256": "81209460f47ce08328abaa7e13877ee066444f0d3fe3e97ef0ec519cf588e7f3"
+  },
+  "MarkedChoices": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "c779dbfd2a18a601f026c7c424e115f636cebd214a5ecf9dee3217680295d46b",
+    "source_sha256": "dcc049bfbeda4328943425e679e7787c06d238e3e86913e4e644bc5bdaf6d4fc"
+  },
+  "CouponTransform": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "36afd024642ad43bcbe47b55eac19dfb4c70202191a557ab6674980370ac8406",
+    "source_sha256": "3c49db2d1328aaaf90a1f515dde1e50d3b362c87c1db2e9f7a97efaff06345c7"
+  },
+  "UpperBinomialRows": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "c690d6f62a7bf15ef99728980b9ee8f64081d6ed8ed8779e942ace8487893b46",
+    "source_sha256": "75d11fab5e8caa998776dfd0fe45346c1a214f0e16903e39c28defdbcb8faeb6"
+  },
+  "UpperSmoothing": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "cc8e55702c4a1c2627c40e4f193860917caca09104621682b2376a88003cf195",
+    "source_sha256": "ab3d8135442e01d85687e1b67f9337964b9f9154a429396d2c6148e0625b2f2c"
+  },
+  "UpperBinomial": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "f93ac7c19b0c0e9e095ed1d979c23a194d89e12d7edccf3ed4509884bb0fdeb4",
+    "source_sha256": "f40ab7d5dacc8fb2d7daf316dd614f34cc5316e1f3dc188023e1d4e2d247b381"
+  },
+  "Cap79Suffix": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "c39414a0e6c746cffb8cb6fccbff98e53840e23c0361b2d7210c989b4b41c7bb",
+    "source_sha256": "e0142268c1ede854a350b1ade3b9ae840889739892388c62056a715bbb4b23e9"
+  },
+  "Cap79Prefix": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "a0b7c473607e2138a95467397705f30b665087b8d09fe8cd86acdb479e732028",
+    "source_sha256": "430aad71f72cfc8ab2d5e5e1c6fc7abad4c695dd42c4e7e84ba9835b8158dd8f"
+  },
+  "UpperCount": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "fe3d3fcb33ef7eb4eb825ba58968d7683dc00a41b882f3996ff2769549ecc6e1",
+    "source_sha256": "ae8fcc114ada350366c04a8456ff75a04828105bb364dec18e1c94a7b64e7b56"
+  },
+  "Cap81Binomial": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "0152eeb597517485ac75d48c8d58c92e8cd2376a34698b04cb8457f8c53c7c0c",
+    "source_sha256": "a9cbb9d05a83662efeb3ea7c4f7909e35ba89ba3398a4e506812138c5d1ad559"
+  },
+  "Cap76Cover": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "c851a00a68f15859b04d5cdb1bba994c03d643c5330f182de1a3aab6bd302367",
+    "source_sha256": "ff56fea877516818bf662c891bb30deb0ee5253b7970c01194376f55e5845eed"
+  },
+  "LaplaceEnvelope": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "8125fe9b78e28446600d82aa29da3a4a07a2dfeee7a69059c71184f39cd7dd59",
+    "source_sha256": "62dbfa320a1b6068791732f3d1148623dbac6b4940e660cfa45fd40e38e99f45"
+  },
+  "LaplaceLocal": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "865bb7fe48baa8634bee13911298c441d5374f7c2cc58ae14cf9c18c72bcc024",
+    "source_sha256": "65dc0b49b8ca83a007ebfab9946aef027b00a1b7c4f61ae70de1d0131556e239"
+  },
+  "SingletonVariance": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "7540b722c15bae3cf4b54b5b06064baacb917369937fba630b23f7822c3afc63",
+    "source_sha256": "32437fd14de4c9b578091de06f5029aa6fe93bb1b2f921761e4eb61578f6d9bd"
+  },
+  "PositiveListLaw": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "55de1fff78f1ae0740d34c4418af03be76c1976a833ab88e3c660023a9997084",
+    "source_sha256": "32a6e31ef44f426cb8bc96aa7d5db1151687bf4d0a44d3553ae722c2f0f0932c"
+  },
+  "UpperGraphFit": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "27752dc416bec43ceb36392f6df39b1bd978be861b5ef7327e4a6aa411aa0bb9",
+    "source_sha256": "b1b1035332630e772dbae23f9fc6fe9b59cfce1219230e3281f308cbdbe49da7"
+  },
+  "Cap79Singletons": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "af308de946d41d6ae2cd474dc12c4c3fbb288e378a77f2d532d3191da92b6527",
+    "source_sha256": "7c34a695ecd66ffd62b2b6436b3fb09faa12373b6d45b280251a95f7f788a433"
+  },
+  "StarCount": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "8f850f8ecc361a2db6b2c8d67b90042c471d3b232fdce6fc1c977b23c4abf015",
+    "source_sha256": "7a247c80386022e0f9c6201de2b82b4ef812322414fc31d5ca40a9394230b5ec"
+  },
+  "CountingKernel": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "0d8d47730a2e08f18535f733751ff7c82b91315456ad19b73d518d0cc1899cbd",
+    "source_sha256": "dc4bc5248b2d27025a6641667ea5713386f821224c53b058fb48425f23d303ab"
+  },
+  "DeletionBound": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "1a27099a52a64e6d743de212d9e82946033a9353f30b452484ac1354852b87c7",
+    "source_sha256": "66b5d066b8a102aec1d35cfeb681bda741cb2663632402cbdb6c260a0ae3d18a"
+  },
+  "MarkedStarGraph": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "44dd37f4cbdad3866010a95935d28259ee10c32fd32f59e3c8bc7120364851da",
+    "source_sha256": "c2ac4da83b52aaf85e627abe47a89bb5dcd3a36fbd937b06e6ae3a7da329176b"
+  },
+  "DistributionKernel": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "05f3625dd464df20e44bf5354fba93e7c4da52f5a0a240142e7c5587a4f027c0",
+    "source_sha256": "1207f95de4b1a537f23629f244c56a37d228afec95352ebe18b456edd0746f75"
+  },
+  "PositiveMarkInduction": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "1e1aedc930fdaf454233f2b8146904d8bfdf07fa9e3aeb3a38d6430b4f9b7ded",
+    "source_sha256": "7483b28b2d58a3f2d73a47df07a3df1f7ca4cba3359c3cd1fbe107f22874b368"
+  },
+  "AveragedStar": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "d2a2ccc2d3271de0462dbaf0c368e10fc96ba531297b19999c29f5aa5e9d5d1c",
+    "source_sha256": "ae5b6eae96715ae9d4f32d5c5de440b220be223377be5bcd28f3d27061a49a8c"
+  },
+  "PositiveMarkStar": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "31bd8f7b19b305bf1381072fe48a4df6c127ed7eec3781c6d856f048c22e0807",
+    "source_sha256": "554aba7b8646d71f1d1412f80e704bd9bf8b99c563e24b9c5b35edc347023130"
+  },
+  "Cap83DualStar": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "91ecbb202bb320668d3ee3f5f7d25b7223912d53ea42a9951eaedbb4344b6ce4",
+    "source_sha256": "d063136fc814b6d11b9ab09be3440a939125d6d85faa65df8dd7c688a2bbc44c"
+  },
+  "Cap81TripleStar": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "3ad11b4fa58bff86465983b95fa68e3a255d28e1c682e68071749ac24b2698bd",
+    "source_sha256": "58232cf56dae3c5dcc15d04d36f9d73a8d6bae1c64a405a1d8ddd6020bea172e"
+  },
+  "Cap76Even": {
+    "mode": "fresh",
+    "object_sha256": "51611bef6e84ad89fe090384f7f1682854063e0d2a5dc5bbb1ab55400a55c1e4",
+    "source_sha256": "4bbf2dd832a3da0c3865affda3498b730a9592d046068b23d79ac0c82f12350c"
+  },
+  "Cap77WidthChartDefs": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "5dc93a7517aa77d2c8a5509f21aca652ac767725b3970086769ecb722323bb77",
+    "source_sha256": "2189987edfe4a75f59c1964baa019242f9215ef9780448bd3837a15b0c939d61"
+  },
+  "Cap77WidthChartData": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "854113d67c18f5641656de337a474c78c7663f3bd9d29a7c503cae04c27910b1",
+    "source_sha256": "1a884144655616667eee46438537b35cf432154dd97293039d64bd46eb7a5910"
+  },
+  "Cap77WidthChartTiles": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "cf503c376414a09eba0b974b9ee14b0488d0e166e7011cdd2211f52b5a3411ae",
+    "source_sha256": "127c1d9062055a657cfc541e4012fd22eb37e03f9b780c3dac44a397c704874c"
+  },
+  "Cap77WidthChart": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "b2a5668b3de34009e090884d8d6dbebe44e1c02906734e14136571cc6a0f649f",
+    "source_sha256": "e687e82159cd2d2acef9689e0e3b98460d498b97a8ddd42455c72dd981a12ec0"
+  },
+  "Cap77LowZeroChart": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "b4f884c74d6f2228ad1ace4eb7f32fb24acf9b0f4366ab74f49145a0cfe93e47",
+    "source_sha256": "b2a4763cad604f2a488d7ec4988bad89de4515e6113f81bde0dcc9e66beb64b1"
+  },
+  "Cap77RowBalance": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "7c36981e9be5aea56b7f41e8c58c08d51b269212ff4d54cf34003fa40eee6a57",
+    "source_sha256": "c24b8be903141ee07c9bd6fed927aa5a9cf83c2024d91388c5964d41ce136cea"
+  },
+  "Cap77OneRow": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "bed1171b3a0a9852aeec7594cb10f7e4c6415bba5a8f7ee65ba0f0aab1b728ef",
+    "source_sha256": "79177a031c17e18fae216780803925b6ac8efd8917ce070b8aa53089a1bf0742"
+  },
+  "Cap77NarrowBudget": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "45bbbf3a32c51993e5ab3413c94c180f1b9bfc35bf5aae12e9682293c474566a",
+    "source_sha256": "dfd44f864d89461490c8b501dec78710c10e7ff4dd9f64a3729cc0c307956685"
+  },
+  "Cap79Scalar": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "8588c799624940083a77280137f9a364ed21c340f6b5db47d128b36dab1af8bd",
+    "source_sha256": "475be11c694369fed642d4f036b9539e10a3bfb633e9d449654b09ffdd8d80c1"
+  },
+  "Cap79Probability": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "4739bcd2f032ed2eb7771cd1ee6dacf140dd64ad18368aa6b33ec8b5d76b2169",
+    "source_sha256": "4784ec26a7a93ced87a7a9a1e19ebd4d401d476fe771750d91b04416310d5a01"
+  },
+  "Cap79FastMass": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "d74ec1ca22fa90fe101457d064415d9caadc7fd048b01f109234cfe3ed498e14",
+    "source_sha256": "aab4f0cf3f6045709ec47c08a7a27c1715357331dbb04c4852d917551eca9e25"
+  },
+  "Cap79Mean": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "48fff44668c9141763a2ef97fbdb060886c2a3a7c86fd08dfa9ab7fe793b537a",
+    "source_sha256": "3f374c00236ac7b6fc167548de121db4711c6b9c9ac000ddb558f07c63eb46ab"
+  },
+  "Cap79Peel": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "b36fd6909f51fb31ebaa962f47a5bca65a5c27820d37d64aa16c0dfc9f904971",
+    "source_sha256": "1786423d1cc53c8194e3725e9f8932037b0736475ea1cb9409793006592e2c77"
+  },
+  "Cap79Tracked": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "01b909e91de2120e07bac1cee7f242d1a554c337cdd1d384b320ef7372f9396e",
+    "source_sha256": "58185b8b54dd454cab048ad72015fa0dc6ed7deb45f528afbaf1bb1c3d828103"
+  },
+  "Cap79Reward": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "b34fd4a365aa0a9e519093d26b71e259f080c10cf57b9136e9b394168713418c",
+    "source_sha256": "231f1808d1efb14f921fc5f34f025d2dec8d9a41dfcbbf588934150eaf16bc97"
+  },
+  "Cap79Profile": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "a61ba67ae58d6b4069c2c440a198d46d7437b8e314972d380df14772fbff08d5",
+    "source_sha256": "6d9fe9e76cb331520b2ce972e66841f0e7f1ee7d36f0136430d682288ffaeae7"
+  },
+  "Cap77Product": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "b447672547f21e62f252b05d995ec2b553d3f776458418a95900adcbd5f006c4",
+    "source_sha256": "ebb15247b83bc61a3854cb8cf23a4cec5bb40eb0cf19a9caa1a03baff0c210f8"
+  },
+  "Cap77Growth": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "8ed91d4395e0a213a47b365a8394229fff7677e99346bab0f2f291994f290e6c",
+    "source_sha256": "c4a122b46c23a48afd5819745eac37c1cc4a2c3841a96055a5e410a48e379888"
+  },
+  "Cap77RebalancedGraph": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "c3b515d01d4d73c4f8b78f1b1bddd434d6baae919a29cc7a1fd3c8d47fa37126",
+    "source_sha256": "cfee320c119a831550bcb99218d35c198a4fc61d616e067ca90c22e265ce5550"
+  },
+  "Cap77ZeroFibre": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "b6210190ccf77b87f3dade10a03021504e43fd0887f89d54c73149f546b30a31",
+    "source_sha256": "40f5071cebdfa6a49cc4d4f28ff42f86b3d7abb08370bdd42cd21559b0dbf81f"
+  },
+  "Cap77WidthChartLogs": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "b27e469aa423337c39e757cd56132a399a551780439c436d7b0e7a8ea013e4d4",
+    "source_sha256": "27a13379bbee161ab2e46c5a9fe91ecb011c37fcbf87c7f3dcd09061c11f0749"
+  },
+  "Cap77WidthMeasure": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "e4521f48ca001f0c3968020cf52c8eaae6042f126185b767412898b4f0827842",
+    "source_sha256": "f43f60df313b5c1c30673fc6f46ba623b2c81193157293014ffd29340bd3302d"
+  },
+  "Cap77ProductGraph": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "fe9fd6533e913ab9489e188ea48127b7b94ac8b54a266f94057465aff567d05d",
+    "source_sha256": "5501242e82d0e1bfb11e608c08da87b9de8b875c4c3aea7104f258753ec2d8e5"
+  },
+  "Cap77WidthPlanes": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "eccab703bd4341755d06985dfc5d49bf4cd13a5be28603656f452a296eb9bc31",
+    "source_sha256": "5a84597447fc5832e4c260663df8149422ea88c8879b08aa3dcf7856ea8328e5"
+  },
+  "Cap77WidthPrice": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "e35fe3cc19c068adb34ad395004edb1d81126d7f7085bb95cecf3b8eb6479de4",
+    "source_sha256": "727225f3be92447d0cf0f85cbdbdb7ec56cbdd39f949bf07339cb76777c6c954"
+  },
+  "Cap77ZeroChart": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "403e04a36af0397f1c328f8d475fb2bf2dbef3cc4c72903d362122b9e747540d",
+    "source_sha256": "6a299b8207015d15aa4133333a13840a4e9b208814e8ff2049b1cd16148cfa77"
+  },
+  "Cap77LowZero": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "fe954ac15495d884cf117fe83be6fae4b3b58580c634dedd8e444a7dbf7e2282",
+    "source_sha256": "a30d379e24e795558c11adc2ea11d4c227a56f96adb39d76d8e3aa4f922fd1b4"
+  },
+  "Cap77SingletonLarge": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "12df0ece6f3066a85e5a0682bc7fb6dae9d2573be2b96536ecded611bbc3f41f",
+    "source_sha256": "e40d772d50c70c0302b28e20ddac8cd3a0018ed192925560cd7bafa8873e0093"
+  },
+  "Cap77PositiveLow": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "906324057ae9ea40ac60934771b9f8c71710a8172483af03377e4ca307854789",
+    "source_sha256": "cc1fd1eba023217c5566ca0de43f714b3c0bd12e9d6710a8b377608df7828b9b"
+  },
+  "Cap77PositiveTop": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "d541344715a492d2f9be24210b35d1617d4c1255b1a0ca01b695d8ac841e2f28",
+    "source_sha256": "baeebd43867286c606b4a7c8e6c922fbf4c823815a981855efbdce7d4373c752"
+  },
+  "Cap77PositiveMiddles": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "ad8105561df24872d35478a6fbb235fb31010b851e9b225352ede8018a93d5cb",
+    "source_sha256": "1fc7a098cda0cfb16df0a749bbcd82139c4ab8e14166d4eb113c6b01f3e2340b"
+  },
+  "Cap77MarkedMiss": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "64c2843ea60ddb9166b019b872d326e0505a0762c40967c08e1f389d46431887",
+    "source_sha256": "f31d0d64afca4d2c51e097198c4a5da4f5f63e8f16794a8303a880f582fb6bd6"
+  },
+  "Cap77UpperSingleton": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "6f3138fb9557b2c46ddde8509690aa99d6f73959a78081cdd54ef8133752f234",
+    "source_sha256": "f368748fb1384456665483286aff78251930613610f1dff55028a14e11b2fe5b"
+  },
+  "Cap77PositiveResidual23": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "01e2b48c3c70d4f5b5f4207b06b3fd2586815b7513bb53a75f1cbcd77e3eb6bf",
+    "source_sha256": "d4eafd9cc59592a0e8f90f819cef167dbd679a5d92f58fb264b3422e57ce6318"
+  },
+  "Cap77PositiveLow64": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "1d0ee891f773629547a2e526c91a210e76eb56d2752cd5819355e3c8242bac51",
+    "source_sha256": "5a466b46c65225a43518f94146fb21c9e56a13cdb84f2e7a5f6d78b43c3a9191"
+  },
+  "Cap77PositiveResidualLow64": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "7ca35f7052e59d3f04421837ab1e081feaaae9ec752ad9babe720d7155d450c2",
+    "source_sha256": "b69fd203e27be3ab13d9b77c298c8ddf195ec9d309b4caa55fe714aa2d5292dc"
+  },
+  "Cap77Narrow": {
+    "mode": "retained-unpinned-object",
+    "object_sha256": "f3d28a15ba05bbf5d882c185e8b1c8349fb7c17905e272ce7ea450eac0cff084",
+    "source_sha256": "f58eee98e549d8c3d3b4258abe93b1c2b90e836b81a7924575160bf1d1734874"
+  },
+  "Cap77NarrowBinary": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "7bd1ad3483ab09139312598bf5c00b0bee6a82332ed11dc0a97f36ec9bce3679",
+    "source_sha256": "7c5af95ed9d7a3d8b39b12f8cd39e7736628f3eb09a7fd796b4344ae4b65e578"
+  },
+  "Cap77AdversaryPositive": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "851b988616ac7fde3bec2a592657d77def76ac0c7145177e2ba47f365c452ca1",
+    "source_sha256": "0c4c2b6a35a837b1e974e6e84fd170ac534a4b8eaf4e0c2ec80c9ba564bf0ea1"
+  },
+  "Cap77ErasureMean": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "00cc9233f40db9dbfb57d01c722f709a808388c29db3c01fa226c196e83141a1",
+    "source_sha256": "e2225454c484d8888b397f15a5a9cd090e0cfd29f654676f0f4f249ceb3f8aa7"
+  },
+  "Cap77UpperSingletonChart23": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "01ef20794d2ffe5eb1201a1b7c231ab123387c7cd102b81c9e929cd60aa2c81a",
+    "source_sha256": "7de14651f2ffa060bded7713a2ca4e5c354ae71d8314d8b2e3e97af526976040"
+  },
+  "Cap77PositiveResidual22": {
+    "mode": "fresh",
+    "object_sha256": "e8d52111f70b40e1ecbb867acef3013718d3c2cb51fbe5c31bf894342dacf3ec",
+    "source_sha256": "4f59862cf75fda05ad88a5eed1abe3333cf0d8d03839371a1e126750385a9657"
+  },
+  "Cap79Cover": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "bae5fb8e1bc646ed19e0635ae0e89037f3316cae3bc65b04be355f1eb9636253",
+    "source_sha256": "a4e14d1fcb123880af13e5a6bc3ff2bd3581c85de4cec8bb6edc8ff7b9c992f3"
+  },
+  "Cap79ListRows": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "a35d03e56e7514e47bd425536bc082bd1aa92c27fea355c303b7bac87c130861",
+    "source_sha256": "c8748273551fa92c53b01937b3ffa39af1e5f5a0a32af182e701422e18938de5"
+  },
+  "Cap79ListProfile": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "5ab00ba1e50abcb191c85e8098c696e5ebf9c0e9dd58a39ad15cd9bd0a64a054",
+    "source_sha256": "e82079fcdef5838d1684212ecc21a5416edf477b6ffe6eab20f553f2af5c4759"
+  },
+  "Cap79List": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "55baace91f535465c1119c23d775f8c978008feffbaaed87a40c44a987b1db9d",
+    "source_sha256": "51bd7dc1dea07fae229fd832c8f06f6774d45a7d53ee62997176ecfc03e3683f"
+  },
+  "Upper83Scalar": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "ede8a366175f616d08e0c83ba40dc451817a5b50a39dfd34aec3a8c40a0103e5",
+    "source_sha256": "1e8d111e08a21eb0ed51d0c53a120ac6be0cf7b28b916fbbf4b99d105933b248"
+  },
+  "UpperGraph": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "be475310043f6454c2a90e83d6180fb85534ed6e8ca7c2cd0bb3ffb11c1b71de",
+    "source_sha256": "8083bb542d7ce9f42caeb126356291798e5671fde7b851e436e9afeb3053cd8a"
+  },
+  "UpperEnvelopeShape": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "34c7357f89ed455e92be30cb14ff61dfdb4260a3fd85519cde4742d6f3be7d26",
+    "source_sha256": "cebde8ea7d702149d3974cf5168ec60b15c813367ef04223fbd2916b15e3d779"
+  },
+  "Cap85Peak": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "5a099e2462182ac958c05018e954aa84c25b02e132e07c6aa236d0a5427fc469",
+    "source_sha256": "ae23b4d96cbc62c7077e996f1bb8e7c0f295ad1e2996086c4c6a9e533ed1ad3b"
+  },
+  "UpperEnvelope": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "715e400edfe17e450045a16b6a6e7589d56af610320cbd5b721b4391f2ce062e",
+    "source_sha256": "db403cf22091f05cfad2935c085c7c4b71fec02fa3b43f057238e045abaccf90"
+  },
+  "Upper83Lists": {
+    "mode": "receipt-hash-match",
+    "object_sha256": "1975c8c2ff6ef073dd0970e67994391fc07490e4e3c9c20aa357ab45d86edff7",
+    "source_sha256": "a168ddbeba056ec33cbc3c70039d559372e4daac1d4c5b9557a1cdd612c2604b"
+  },
+  "Cap79": {
+    "mode": "fresh",
+    "object_sha256": "4ae5c29c5c747a7f6abb518044e2e91a17623221ba5c1ed567a3f8fd88a630a5",
+    "source_sha256": "7cbaf0593a50ca29c4a819f0f884d56588c8c424751fede0eed3813043e3f8ba"
+  },
+  "Cap81Scalar": {
+    "mode": "retained-unpinned-object",
+    "object_sha256": "add913c9471ddc446d0cb2ce809700fb074aa1256f52ff1c172fb815467d3eb5",
+    "source_sha256": "a92ee64655a60b2820a3fd9dd16e9c8f9f285bdf0dbbe57957f76bde29276cb8"
+  },
+  "Cap81Triples": {
+    "mode": "fresh",
+    "object_sha256": "1a1ebd7e8a28a8a133feba31f6c1fc61889da5857faaed677033408304ff208c",
+    "source_sha256": "7a138ed6af9efad32955b6f6336f656408301a3e9c19b9289d0263ea1fed48ae"
+  },
+  "DeltaDistributionBudget": {
+    "mode": "retained-unpinned-object",
+    "object_sha256": "5ec3d172481c3f189ff191604f6567ffec0b33b5199d8ac0372d6b4882589d34",
+    "source_sha256": "c413428c93419356e5318e21b85437db6ef5592fbc2aeb8a8cbcd710deae49e6"
+  },
+  "DeltaDistributionEnvelope": {
+    "mode": "retained-unpinned-object",
+    "object_sha256": "cfd1db9afe06e7f44e0e64ee68252d727f008880bc0e605037481ad2b44b1d6f",
+    "source_sha256": "89ddb9abf4cf9d1e40c978c5099759c3261b33b6abcac2484cc45a50d9ef3539"
+  },
+  "PositiveCoupon": {
+    "mode": "retained-unpinned-object",
+    "object_sha256": "b563332182df5bf9c25f2e3b8320eb457f80b2b855eeae2f12305b11d2be0be7",
+    "source_sha256": "e9ea89ca997f6257e1e62d59399e16bfef26997f88d79f002c88b76ed7098494"
+  },
+  "ConvexCouponEnvelope": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "50935d97784ab75c6be2c057693657961a2f38259b80e31ca9c26458792bcccc",
+    "source_sha256": "e500fd06db887652a302986eb0cc3dd907521300f4ecf3def4f0695d95259aa5"
+  },
+  "ConvexCouponProduct": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "0968ec044ca257132b4dd0f968198bdaeaee9653d5ba1ee730bcc9d88b5e0f9e",
+    "source_sha256": "d310c4a3a7935db37ecf0751047a50eedc8babc28e1d4814ded49118ee707bee"
+  },
+  "DeltaCouponBridge": {
+    "mode": "retained-unpinned-object",
+    "object_sha256": "5c0812872c4e079f4487f6e082b5e32828920e72a33854244ae12b0bd81f0bf0",
+    "source_sha256": "70c8b041e271e2bcc1e675634b566694d17df7c9e776a8ce20367e56243757ce"
+  },
+  "Threshold": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "71f5a4ee7e4adb9b7c5af5c219b4f7c09c4010bec3f3e17b9c7a5df87e8d8ea9",
+    "source_sha256": "6f1be8877e446badd33ce2d92e0456fb47c3441a2f55415318630e4f656a1845"
+  },
+  "HighDegree": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "c19c303969959a550b71a5da8f3d3dc34c07408f4cc09b2e373332c23854c67c",
+    "source_sha256": "e8c8bb977eb72840a553313c3827ed1df6944c8e0931fb127870edc3f858d1da"
+  },
+  "Frontier": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "355c564ed4601d96e4e555998e7e0a398721c3107aacc374f0259e7d433864fb",
+    "source_sha256": "4a52961a7dc8205c18199c55f978ef8286b9434cb23bf28b64206f0d21134597"
+  },
+  "DeltaReed": {
+    "mode": "adjacent-source-match",
+    "object_sha256": "582fb8265e4f6d98207d08afbd3b8eeb3772655ca4e3a674e32be373a79a5f56",
+    "source_sha256": "df0aad339a4d7e10295f668ab8a4af23b13060fb6bb77942e4a05b6ada30c06d"
+  },
+  "UpperGraphEndpoint": {
+    "mode": "retained-unpinned-object",
+    "object_sha256": "f74efcfc928a7eb2527b3a081338eb4fcea174d6adb09a2cec64b0083a998409",
+    "source_sha256": "691f0e0e98f26409df10783fa19340babedb25dc91d609cd2fbea2c20bf45e01"
+  },
+  "Cap83DualApplication": {
+    "mode": "fresh",
+    "object_sha256": "def11090f38505f17745f33dfb77e7281e5e84aca23d2d0c8ea9b2f74ccfbe39",
+    "source_sha256": "b7af2896525bfe34c91ab7831bd1bf9df608446c6d610040e95a0e19a19a27ad"
+  }
+}

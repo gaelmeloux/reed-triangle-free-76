@@ -1,0 +1,38 @@
+{
+  "one_retained": {
+    "constant": ".07575",
+    "first": ".00368919",
+    "maximum_four": 76,
+    "trials": 39,
+    "leaves": 668,
+    "depth": 28,
+    "minimum_box_slack": "164878793564537453/8847360000000000000000000"
+  },
+  "four_retained": {
+    "constant": ".0745",
+    "first": ".00412",
+    "maximum_four": 76,
+    "trials": 36,
+    "leaves": 282,
+    "depth": 23,
+    "minimum_box_slack": "710044971137820967/409600000000000000000000"
+  },
+  "at_most_twelve_fours": {
+    "constant": ".0745",
+    "first": ".00412",
+    "maximum_four": 12,
+    "trials": 40,
+    "leaves": 337,
+    "depth": 22,
+    "minimum_box_slack": "1395865009898399563/2048000000000000000000000"
+  },
+  "ordinary_excess_0013": {
+    "constant": ".0758",
+    "first": ".00412",
+    "maximum_four": 76,
+    "trials": 40,
+    "leaves": 1178,
+    "depth": 34,
+    "minimum_box_slack": "18017602505534274203/2097152000000000000000000000"
+  }
+}
